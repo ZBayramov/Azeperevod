@@ -5,6 +5,7 @@
    3. Flags lowered by ~1cm, spaced +1cm apart, rounded corners preserved
    4. Full-width stretched footer, email under phone, single-line legal links
    5. Scrollable, responsive legal modals
+   6. Header navigation: wider spacing (+~1cm) and bolder labels
    ============================================================ */
 
 /* 1. Let the animated background ribbon flow all the way through the footer */
@@ -153,4 +154,14 @@
 }
 .modal .policy-copy p {
   margin-bottom: 14px !important;
+}
+
+/* 6. Header navigation: wider spacing (+~1cm) and bolder labels */
+@media (min-width: 901px) {
+  .header .nav {
+    gap: 38px !important;
+  }
+  .header .nav a {
+    font-weight: 800 !important;
+  }
 }
