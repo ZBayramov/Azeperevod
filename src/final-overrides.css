@@ -3,7 +3,7 @@
    1. Full-height animated ribbon through footer
    2. Logo +0.5cm top breathing room, no blue border on lang switch
    3. Flags lowered by ~1cm, spaced +1cm apart, rounded corners preserved
-   4. Full-width stretched footer, single-line legal links
+   4. Full-width stretched footer, email under phone, single-line legal links
    5. Scrollable, responsive legal modals
    ============================================================ */
 
@@ -70,30 +70,42 @@
   }
 }
 
-/* 4. Footer stretched across full width, legal links strictly in one line */
+/* 4. Footer stretched across full width, email under phone, legal links strictly in one line */
 @media (min-width: 1024px) {
   .footer-layout {
     width: calc(100% - 48px) !important;
     max-width: 1600px !important;
+    grid-template-rows: auto auto !important;
   }
   .footer-logo {
     grid-column: 1 / 3 !important;
+    grid-row: 1 / 3 !important;
+    align-self: start !important;
     padding-left: 0 !important;
+    margin-bottom: 0 !important;
   }
   .footer-address {
     grid-column: 3 / 7 !important;
+    grid-row: 1 !important;
+    padding-bottom: 0 !important;
+  }
+  .footer-layout > .footer-email {
+    grid-column: 3 / 7 !important;
+    grid-row: 2 !important;
+    align-self: start !important;
+    margin-top: 10px !important;
+    padding-bottom: 10px !important;
+    font-weight: 800 !important;
   }
   .footer-layout .footer-socials {
     grid-column: 7 / 13 !important;
+    grid-row: 1 !important;
     padding-right: 0 !important;
-  }
-  .footer-layout > .footer-email {
-    grid-column: 1 / 4 !important;
-    padding-left: 0 !important;
-    font-weight: 800 !important;
   }
   .footer-layout .footer-policies {
     grid-column: 4 / 10 !important;
+    grid-row: 2 !important;
+    align-self: end !important;
     flex-wrap: nowrap !important;
     white-space: nowrap !important;
     justify-content: center !important;
@@ -101,6 +113,8 @@
   }
   .footer-layout .footer-copyright {
     grid-column: 10 / 13 !important;
+    grid-row: 2 !important;
+    align-self: end !important;
     padding-right: 0 !important;
     white-space: nowrap !important;
     text-align: right !important;
