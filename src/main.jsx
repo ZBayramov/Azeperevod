@@ -83,7 +83,7 @@ function FacebookIcon(){
 function Mark(){
  const [failed,setFailed]=useState(false);
  return <a href="#top" className="brand" aria-label={`Azeperevod.com — ${t.toTop}`}>
-  {failed ? <span>Azeperevod.com</span> : <img className="brand-wordmark" src={brandLogo} alt="Azeperevod.com" width="800" height="307" onError={()=>setFailed(true)}/>}
+  {failed ? <span>Azeperevod.com</span> : <img className="brand-wordmark" src="/assets/logo-azeperevod.png" alt="Azeperevod.com" width="800" height="307" onError={()=>setFailed(true)}/>}
  </a>
 }
 function Title({eyebrow,children,light=false}){return <div className={`section-heading ${light?'light':''}`}>{eyebrow&&<span className="overline">{eyebrow}</span>}<h2>{children}</h2></div>}
