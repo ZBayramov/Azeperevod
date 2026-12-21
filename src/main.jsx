@@ -64,6 +64,14 @@ function LinkedInIcon(){
   );
 }
 
+function VKIcon(){
+  return (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path fillRule="evenodd" clipRule="evenodd" d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1.5 6.2c.08 3.9 2.03 6.25 5.45 6.25h.2v-2.23c1.25.12 2.2 1.04 2.58 2.23h1.85c-.48-1.75-1.74-2.72-2.53-3.1.79-.46 1.9-1.57 2.16-3.15h-1.68c-.36 1.29-1.44 2.46-2.38 2.56V9.2H10.5v4.47c-.96-.24-2.16-1.4-2.21-4.47H6.5z"/>
+    </svg>
+  );
+}
+
 function FacebookIcon(){
   return (
     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -174,7 +182,7 @@ function Footer(){
     <address>{city}<br/><a href={'https://wa.me/'+contact.phone.replace(/\D/g,'')} target="_blank" rel="noopener noreferrer">{contact.phoneLabel}</a></address>
    </div>
    <a className="footer-email" href={'mailto:'+siteEmail}>{siteEmail}</a>
-   <nav className="footer-socials" aria-label={lang==='ru'?'Социальные сети':lang==='az'?'Sosial şəbəkələr':'Social media'}>{contact.social.map(social=><a key={social.label} href={social.url} target="_blank" rel="noopener noreferrer" aria-label={social.label}>{social.label==='LinkedIn'?<LinkedInIcon/>:social.label==='Facebook'?<FacebookIcon/>:<img src="/assets/vk.svg" width="24" height="24" alt=""/>}</a>)}</nav>
+   <nav className="footer-socials" aria-label={lang==='ru'?'Социальные сети':lang==='az'?'Sosial şəbəkələr':'Social media'}>{contact.social.map(social=><a key={social.label} href={social.url} target="_blank" rel="noopener noreferrer" aria-label={social.label}>{social.label==='LinkedIn'?<LinkedInIcon/>:social.label==='Facebook'?<FacebookIcon/>:<VKIcon/>}</a>)}</nav>
    <div className="footer-policies"><button onClick={()=>setTermsOpen(true)}>{t.termsTitle}</button><button onClick={()=>setPrivacy(true)}>{lang==='ru'?'Конфиденциальность и cookies':lang==='az'?'Məxfilik və cookies':'Privacy & Cookies'}</button><button onClick={()=>setAccessOpen(true)}>{lang==='ru'?'Доступность':lang==='az'?'Əlçatanlıq':'Accessibility'}</button></div>
    <small className="footer-copyright">© {year} {ownerName}. {t.rights}</small>
   </div>
