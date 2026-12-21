@@ -1,7 +1,7 @@
 /* ============================================================
    FINAL PRODUCTION OVERRIDES (Dec 2026)
    1. Full-height animated ribbon through footer
-   2. Logo +0.5cm top breathing room, no blue border on lang switch
+   2. Logo +0.5cm top breathing room, brighter/vibrant colors, no blue border on lang switch
    3. Flags lowered by ~1cm, spaced +1cm apart, rounded corners preserved
    4. Full-width stretched footer, email under phone, single-line legal links
    5. Scrollable, responsive legal modals
@@ -16,9 +16,13 @@
   background: rgba(255, 250, 242, 0.52) !important;
 }
 
-/* 2. Header logo lowered by ~0.5cm (18px) & clean language switcher without blue border */
+/* 2. Header logo lowered by ~0.5cm (18px), boosted vibrancy & clean language switcher */
 .header .brand {
   padding-top: 18px;
+}
+.brand-wordmark {
+  opacity: 1 !important;
+  filter: brightness(1.08) saturate(1.38) contrast(1.06) !important;
 }
 @media (max-width: 550px) {
   .header .brand {
