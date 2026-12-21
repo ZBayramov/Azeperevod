@@ -187,9 +187,11 @@
   margin-bottom: 14px !important;
 }
 
-/* 6. Header navigation: wider spacing (+~1cm), bolder labels, and iridescent gradient matching H1 */
+/* 6. Header navigation: wider spacing, bolder labels, iridescent gradient, no fl-ligature, and RU/AZ breathing room */
 .header .nav a {
   font-weight: 800 !important;
+  font-variant-ligatures: none !important;
+  font-feature-settings: "liga" 0, "clig" 0 !important;
   background: linear-gradient(90deg, #9a4f24 0%, #6b6330 35%, #1f6b6c 70%, #1b3b72 100%) !important;
   -webkit-background-clip: text !important;
   background-clip: text !important;
@@ -204,5 +206,16 @@
 @media (min-width: 901px) {
   .header .nav {
     gap: 38px !important;
+  }
+  html[lang="ru"] .header .nav {
+    gap: 30px !important;
+    padding-left: 28px !important;
+  }
+  html[lang="az"] .header .nav {
+    gap: 24px !important;
+    padding-left: 24px !important;
+  }
+  html[lang="az"] .header .nav a {
+    font-size: 0.94rem !important;
   }
 }
