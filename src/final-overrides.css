@@ -79,7 +79,7 @@
 .footer-socials {
   display: flex !important;
   align-items: center !important;
-  gap: 18px !important;
+  gap: 12px !important;
 }
 .footer-socials a {
   color: #6e747c !important;
