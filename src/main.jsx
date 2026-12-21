@@ -1,6 +1,6 @@
 import React,{useEffect,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {ArrowUpRight,ArrowUp,Menu,X,Scale,Landmark,Clock3,CheckCircle2,Check,BriefcaseBusiness,Linkedin,Facebook,Gavel,AppWindow,BookOpenText,Cog,ContactRound,Stethoscope,Mails} from 'lucide-react';
+import {ArrowUpRight,ArrowUp,Menu,X,Scale,Landmark,Clock3,CheckCircle2,Check,BriefcaseBusiness,Gavel,AppWindow,BookOpenText,Cog,ContactRound,Stethoscope,Mails} from 'lucide-react';
 import edits from './edits.json';
 import {translations} from './i18n';
 import {contact,prices,paymentMethods,brandLogo} from './data';
@@ -55,6 +55,22 @@ const pricesByLang = {
     ['Alban, çin, ərəb, fars, hind, indoneziya, ivrit, katalan, koreya, ləzgi, malay, monqol, nepal, tay, tatar, vyetnam, yapon', '17 AZN/səh.', '19 AZN/səh.'],
   ],
 };
+
+function LinkedInIcon(){
+  return (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+    </svg>
+  );
+}
+
+function FacebookIcon(){
+  return (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3.6v-6.96h2.33l.35-2.71h-2.68V9.6c0-.78.22-1.32 1.35-1.32h1.44V5.85c-.25-.03-1.1-.11-2.09-.11-2.07 0-3.48 1.26-3.48 3.58v2h-2.34v2.71h2.34V21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14z"/>
+    </svg>
+  );
+}
 
 function Mark(){
  const [failed,setFailed]=useState(false);
@@ -158,7 +174,7 @@ function Footer(){
     <address>{city}<br/><a href={'https://wa.me/'+contact.phone.replace(/\D/g,'')} target="_blank" rel="noopener noreferrer">{contact.phoneLabel}</a></address>
    </div>
    <a className="footer-email" href={'mailto:'+siteEmail}>{siteEmail}</a>
-   <nav className="footer-socials" aria-label={lang==='ru'?'Социальные сети':lang==='az'?'Sosial şəbəkələr':'Social media'}>{contact.social.map(social=><a key={social.label} href={social.url} target="_blank" rel="noopener noreferrer" aria-label={social.label}>{social.label==='LinkedIn'?<Linkedin size={22}/>:social.label==='Facebook'?<Facebook size={22}/>:<img src="/assets/vk.svg" width="24" height="24" alt=""/>}</a>)}</nav>
+   <nav className="footer-socials" aria-label={lang==='ru'?'Социальные сети':lang==='az'?'Sosial şəbəkələr':'Social media'}>{contact.social.map(social=><a key={social.label} href={social.url} target="_blank" rel="noopener noreferrer" aria-label={social.label}>{social.label==='LinkedIn'?<LinkedInIcon/>:social.label==='Facebook'?<FacebookIcon/>:<img src="/assets/vk.svg" width="24" height="24" alt=""/>}</a>)}</nav>
    <div className="footer-policies"><button onClick={()=>setTermsOpen(true)}>{t.termsTitle}</button><button onClick={()=>setPrivacy(true)}>{lang==='ru'?'Конфиденциальность и cookies':lang==='az'?'Məxfilik və cookies':'Privacy & Cookies'}</button><button onClick={()=>setAccessOpen(true)}>{lang==='ru'?'Доступность':lang==='az'?'Əlçatanlıq':'Accessibility'}</button></div>
    <small className="footer-copyright">© {year} {ownerName}. {t.rights}</small>
   </div>
