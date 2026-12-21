@@ -187,12 +187,22 @@
   margin-bottom: 14px !important;
 }
 
-/* 6. Header navigation: wider spacing (+~1cm) and bolder labels */
+/* 6. Header navigation: wider spacing (+~1cm), bolder labels, and iridescent gradient matching H1 */
+.header .nav a {
+  font-weight: 800 !important;
+  background: linear-gradient(90deg, #9a4f24 0%, #6b6330 35%, #1f6b6c 70%, #1b3b72 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+  transition: opacity 0.2s ease, filter 0.2s ease !important;
+}
+.header .nav a:hover {
+  opacity: 0.8 !important;
+  filter: brightness(1.15) !important;
+}
 @media (min-width: 901px) {
   .header .nav {
     gap: 38px !important;
-  }
-  .header .nav a {
-    font-weight: 800 !important;
   }
 }
