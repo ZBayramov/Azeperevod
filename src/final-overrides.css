@@ -1,9 +1,8 @@
-
 /* ============================================================
    FINAL PRODUCTION OVERRIDES (Dec 2026)
    1. Full-height animated ribbon through footer
    2. Logo +0.5cm top breathing room, no blue border on lang switch
-   3. Flags 20% larger and ~1cm closer together
+   3. Flags lowered by ~1cm, spaced +1cm apart, rounded corners preserved
    4. Full-width stretched footer, single-line legal links
    5. Scrollable, responsive legal modals
    ============================================================ */
@@ -39,27 +38,35 @@
   text-underline-offset: 4px;
 }
 
-/* 3. Flags: ~20% larger and ~1cm closer together */
+/* 3. Flags: lowered by ~1cm, spaced +1cm apart, rounded corners preserved */
+.hero > .flag-section {
+  margin-top: 38px !important;
+}
 .hero .flag-item {
-  width: 96px !important;
-  flex-basis: 96px !important;
-  padding: 10px 6px !important;
+  width: 134px !important;
+  flex-basis: 134px !important;
+  padding: 10px 18px !important;
   gap: 8px !important;
 }
 .hero .flag-item img {
   width: 68px !important;
   height: 50px !important;
-  object-fit: cover;
+  object-fit: contain !important;
+  border-radius: 10px !important;
 }
 @media (max-width: 550px) {
+  .hero > .flag-section {
+    margin-top: 28px !important;
+  }
   .hero .flag-item {
-    width: 80px !important;
-    flex-basis: 80px !important;
-    padding: 8px 4px !important;
+    width: 104px !important;
+    flex-basis: 104px !important;
+    padding: 8px 10px !important;
   }
   .hero .flag-item img {
     width: 58px !important;
     height: 43px !important;
+    border-radius: 8px !important;
   }
 }
 
