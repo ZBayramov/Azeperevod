@@ -218,3 +218,14 @@
     gap: 28px !important;
   }
 }
+
+/* 7. Sticky portrait photo in About section (desktop) */
+@media (min-width: 901px) {
+  .about-layout {
+    align-items: start !important;
+  }
+  .about-layout .portrait-card {
+    position: sticky !important;
+    top: 110px !important;
+  }
+}
