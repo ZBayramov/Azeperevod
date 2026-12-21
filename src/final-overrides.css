@@ -206,16 +206,15 @@
 @media (min-width: 901px) {
   .header .nav {
     gap: 38px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 36px !important;
+    padding-right: 24px !important;
   }
   html[lang="ru"] .header .nav {
-    gap: 30px !important;
-    padding-left: 28px !important;
+    gap: 32px !important;
   }
   html[lang="az"] .header .nav {
-    gap: 24px !important;
-    padding-left: 24px !important;
-  }
-  html[lang="az"] .header .nav a {
-    font-size: 0.94rem !important;
+    gap: 28px !important;
   }
 }
