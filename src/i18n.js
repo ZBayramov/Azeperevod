@@ -3,105 +3,247 @@
 // Russian is the default. Edit a matching key in ru / en / az.
 // ============================================================
 export const translations = {
- ru:{nav:["Главная", "Услуги", "Обо мне", "Цены", "Почему я?", "Контакты"],eyebrow:"AZEPEREVOD · ПРОФЕССИОНАЛЬНЫЕ ПЕРЕВОДЫ",heroA:"Профессиональные переводы",heroB:"документов для бизнеса и частных лиц",heroText:"Переводческие проекты с вниманием к терминологии, оформлению и срокам.",order:'Заказать перевод',explore:'Посмотреть услуги',trust1:'Переводы для частных лиц и компаний',trust2:'Юридическое образование и опыт',trust3:'Индивидуальный подход к каждому заказу',servicesK:'ЧЕМ Я МОГУ ПОМОЧЬ',servicesTitle:'Переводы для важных задач',servicesText:'От личных документов до сложных отраслевых текстов. Выберите нужное направление и отправьте запрос на оценку.',services:['Юридический перевод','Перевод сайтов (IT)','Финансовый перевод','Художественный перевод','Технический перевод','Перевод личных документов','Медицинский перевод','Коммерческая корреспонденция'],serviceDesc:['Договоры, доверенности, юридические документы','Сайты, приложения и цифровые продукты','Отчётность, финансовые и деловые документы','Книги, статьи и литературные тексты','Инструкции, документация и спецификации','Паспорта, справки, свидетельства','Заключения, выписки и медицинские тексты','Деловая переписка и письма'],legalTag:"ЮРИДИЧЕСКАЯ ПРАКТИКА",legalMore:"Перейти на юридический сайт",legalTitle:"Юридическая помощь в Азербайджане",legalText:"Нужна квалифицированная юридическая помощь в Азербайджане? Как действующий адвокат, я оказываю полный спектр юридических услуг. Подробнее на моём профильном сайте.",aboutK:'ЗНАКОМСТВО',aboutTitle:'Заур Байрамов',aboutRole:"Основатель переводческого проекта Azeperevod",aboutFacts:['10+ лет опыта','МГЮУ им. Кутафина','LL.M. Chicago','Адвокат Азербайджана'],aboutText:"Приветствую вас! Меня зовут Заур Байрамов. Я основатель переводческого проекта Azeperevod, который объединяет опытных переводчиков и специалистов, помогая бизнесу и частным клиентам преодолевать языковые барьеры.\n\nБолее 10 лет я занимаюсь профессиональными переводами, выстраиваю эффективное сотрудничество с переводчиками и координирую работу над проектами различной сложности. За это время мы наладили долгосрочное сотрудничество с десятками переводческих бюро и агентств из стран СНГ, Европы и других регионов мира. В основе нашей работы — точность, внимательность к деталям, ответственное отношение к каждому заказу и соблюдение согласованных сроков.\n\nМоё дополнительное преимущество — профессиональный юридический опыт. Я получил юридическое образование в Бакинском государственном университете, окончил магистратуру Московского государственного юридического университета имени О. Е. Кутафина и получил степень магистра права (LL.M.) в Чикаго, США. Я являюсь членом Коллегии адвокатов Азербайджанской Республики и работаю ведущим юристом в сфере бизнес-авиации.\n\nСочетание переводческого опыта, юридических знаний и навыков управления проектами позволяет мне уделять особое внимание терминологии, смысловой точности и качеству оформления документов. Я лично заинтересован в том, чтобы каждый проект был организован грамотно, а результат соответствовал ожиданиям заказчика.\n\nAzeperevod — это персональная ответственность за результат, проверенная команда и профессиональный подход к каждому тексту.",aboutNote:'Этот текст подготовлен на основе старого сайта. Биографию, должность и опыт необходимо обновить и подтвердить перед публикацией.',aboutImage:'Здесь будет новая фотография Заура',pricingK:'ПРОЗРАЧНЫЕ УСЛОВИЯ',pricingTitle:'Стоимость переводов',pricingIntro:"Стоимость перевода зависит от языка и направления. Цены указаны за учётную страницу.",priceLang:'Язык / направление',priceFrom:'Перевод с языка',priceTo:'Перевод на язык',page:'руб./стр.',pageRule:'Учётная страница — 1800 знаков с пробелами.',discount:'При заказе по азербайджанскому языку от 20 страниц — скидка 10%.',extras:'Доплаты',handwritten:'Рукописный текст',urgent:'Срочный заказ',extraRate:'+50%',legalPricing:'Юридические услуги',byAgreement:'По договорённости',legalNote:'Цены указаны без учёта госпошлин, почтовых, транспортных и иных расходов.',priceWarning:'Цены взяты со старой версии сайта и требуют подтверждения перед публикацией.',clientsK:'ПРОФЕССИОНАЛЬНЫЕ СВЯЗИ',clientsTitle:'Мне доверяют',clientsText:'Опыт сотрудничества с переводческими бюро и компаниями из разных стран.',whyK:"ПОЧЕМУ AZEPEREVOD",whyTitle:"Почему выбирают меня",whyHeadings:["Опыт более 10 лет", "Юридическая точность", "Сохранение формата документов", "Надёжная команда и соблюдение сроков"],why:["Глубокое знание нюансов переводческой деятельности, организации переводческих проектов и работы с профильной терминологией. Отлаженные процессы, грамотная координация команды и ответственный подход позволяют обеспечивать высокое качество результата.", "Юридическое образование и адвокатский статус позволяют мне профессионально работать со специализированной документацией, уделяя особое внимание терминологии и точности передачи смысла договоров, уставов и судебных решений.", "Готовый перевод сохраняет структуру оригинала: таблицы, списки, абзацы и оформление документа.", "Я работаю с проверенными лингвистами и лично координирую проекты. Это позволяет организовывать работу над большими объёмами документов, соблюдать согласованные сроки и по возможности сдавать готовые материалы раньше установленного дедлайна."],lettersK:'РЕКОМЕНДАЦИИ',lettersTitle:'Рекомендательные письма',lettersText:'Отзывы и рекомендательные письма — подтверждение доверия и профессионального сотрудничества.',lettersSoon:'Файлы писем будут обновлены',paymentsK:'ОПЛАТА',paymentsTitle:'Способы оплаты',paymentsNote:"Доступные способы оплаты. Условия согласовываются перед заказом.",contactK:'СВЯЗАТЬСЯ',contactTitle:'Расскажите о вашей задаче',contactText:'Опишите документ, языковую пару и желаемый срок. Основной способ связи — электронная почта.',name:'Ваше имя',email:'Ваш email',message:'Сообщение',messageHint:'Например: перевод договора с русского на азербайджанский…',send:'Подготовить письмо',mailNotice:'Кнопка откроет вашу почтовую программу с готовым письмом. Отправку выполняете вы. Онлайн-отправку подключим отдельно.',contactDetails:'Контактные данные',location:'Местоположение',consent:'Я согласен(на) с обработкой данных для ответа на мой запрос',formErr:'Укажите имя, корректный email, сообщение и подтвердите согласие.',cookieTitle:'Настройки cookie',cookieText:'Мы используем только необходимые cookie/локальные настройки для работы сайта. Аналитика пока не подключена.',essential:'Только необходимые',accept:'Принять все',settings:'Настроить',save:'Сохранить выбор',analytics:'Разрешить аналитику, если она появится в будущем',privacy:'Конфиденциальность',privacyTitle:'Конфиденциальность',privacyBody:'Данные, которые вы сообщаете по электронной почте, используются для ответа на ваш запрос. Не отправляйте конфиденциальные документы до подтверждения безопасного способа передачи. Сайт не запускает аналитические трекеры в этой версии. Настройки cookie хранятся в вашем браузере.',close:'Закрыть',footer:"Профессиональные переводы документов для бизнеса и частных лиц",rights:'Все права защищены',menu:'Открыть меню',toTop:'Наверх',scroll:'Листайте вниз',paymentCheck:'Уточняйте актуальность способов оплаты перед переводом средств'},
- en:{nav:["Home", "Services", "About", "Pricing", "Why me?", "Contact"],eyebrow:"AZEPEREVOD · PROFESSIONAL TRANSLATION",heroA:"Professional document translation",heroB:"for businesses and individuals",heroText:"Professional translation projects with attention to terminology, formatting and deadlines.",order:'Request a translation',explore:'Explore services',trust1:'Translations for individuals and businesses',trust2:'Legal education and practical experience',trust3:'Personal approach to every request',servicesK:'HOW I CAN HELP',servicesTitle:'Translation for what matters',servicesText:'From personal documents to specialized texts. Choose a service and request a quote.',services:['Legal translation','Website and IT translation','Financial translation','Literary translation','Technical translation','Personal document translation','Medical translation','Business correspondence'],serviceDesc:['Contracts, powers of attorney, legal documents','Websites, apps and digital products','Statements, reports and financial documents','Books, articles and literary works','Manuals, documentation and specifications','Passports, certificates and records','Medical reports, notes and records','Business letters and correspondence'],legalTag:"LEGAL PRACTICE",legalMore:"Visit legal website",legalTitle:"Legal assistance in Azerbaijan",legalText:"Need qualified legal assistance in Azerbaijan? As a practicing advocate, I offer a full range of legal services. Learn more on my dedicated website.",aboutK:'INTRODUCTION',aboutTitle:'Zaur Bayramov',aboutRole:"Founder of Azeperevod",aboutFacts:['10+ years of experience','Kutafin Moscow State Law University','LL.M. Chicago','Azerbaijan advocate'],aboutText:"Welcome! My name is Zaur Bayramov. I founded Azeperevod, a translation project bringing together experienced translators and specialists to help businesses and individuals overcome language barriers.\n\nFor more than ten years, I have worked in professional translation, established effective relationships with translators and coordinated projects of varying complexity. We have built long-term relationships with dozens of translation bureaus and agencies across the CIS, Europe and other regions. Accuracy, attention to detail, responsibility and meeting agreed deadlines are central to our work.\n\nMy legal background provides an additional advantage. I studied law at Baku State University, completed graduate studies at Kutafin Moscow State Law University, and obtained an LL.M. in Chicago, USA. I am a member of the Bar Association of the Republic of Azerbaijan and work as a lead lawyer in business aviation.\n\nMy combination of translation experience, legal knowledge and project management helps me focus on terminology, accuracy of meaning and document presentation. I take a personal interest in organizing each project effectively and ensuring that the result meets the client's expectations.\n\nAzeperevod stands for personal responsibility for results, a trusted team and a professional approach to every text.",aboutNote:'Based on previous website. Biography, current role and experience must be confirmed before publication.',aboutImage:'Zaur’s new portrait will appear here',pricingK:'CLEAR INFORMATION',pricingTitle:'Translation rates',pricingIntro:"Translation rates by language and direction, calculated per standard page.",priceLang:'Language / category',priceFrom:'From the language',priceTo:'Into the language',page:'RUB/page',pageRule:'One standard page is 1,800 characters including spaces.',discount:'10% discount on Azerbaijani-language orders of 20 pages or more.',extras:'Surcharges',handwritten:'Handwritten text',urgent:'Urgent order',extraRate:'+50%',legalPricing:'Legal services',byAgreement:'By agreement',legalNote:'Government fees, postage, transport and other expenses are not included.',priceWarning:'These rates are from the former website and require confirmation before publication.',clientsK:'PROFESSIONAL NETWORK',clientsTitle:'Trusted by clients',clientsText:'Translation agencies and companies I have worked with across different countries.',whyK:"WHY AZEPEREVOD",whyTitle:"Why work with me",whyHeadings:["Over 10 years of experience", "Legal accuracy", "Document formatting", "Trusted team and deadlines"],why:["Extensive experience in translation, project coordination and specialized terminology. Established processes and a responsible approach help deliver high-quality results.", "My legal education and advocate status support careful handling of contracts, charters and court decisions, with close attention to terminology and meaning.", "The finished translation preserves the original structure, including tables, lists, paragraphs and document formatting.", "I work with trusted linguists and personally coordinate projects to handle large volumes, meet agreed deadlines and, where possible, deliver ahead of schedule."],lettersK:'RECOMMENDATIONS',lettersTitle:'Reference letters',lettersText:'Recommendations and reference letters from professional collaborations.',lettersSoon:'Reference documents will be updated',paymentsK:'PAYMENT',paymentsTitle:'Payment methods',paymentsNote:"Available payment methods. Details are agreed before an order.",contactK:'GET IN TOUCH',contactTitle:'Tell me what you need',contactText:'Describe your document, language pair and deadline. Email is the primary contact channel.',name:'Your name',email:'Your email',message:'Message',messageHint:'For example: contract translation from Russian into Azerbaijani…',send:'Compose email',mailNotice:'This button opens your email app with a pre-filled message. You send it yourself. Direct form delivery can be added later.',contactDetails:'Contact details',location:'Location',consent:'I agree to the processing of my details to respond to my inquiry',formErr:'Enter your name, valid email, message and give consent.',cookieTitle:'Cookie preferences',cookieText:'Only essential browser settings are used. Analytics is not connected yet.',essential:'Essential only',accept:'Accept all',settings:'Preferences',save:'Save preferences',analytics:'Allow analytics if added in the future',privacy:'Privacy',privacyTitle:'Privacy',privacyBody:'Information you send by email is used to respond to your request. Do not email sensitive documents before confirming a secure transfer method. No analytics trackers run in this version. Cookie preferences are saved in your browser.',close:'Close',footer:"Professional document translation for businesses and individuals",rights:'All rights reserved',menu:'Open menu',toTop:'Back to top',scroll:'Scroll to explore',paymentCheck:'Confirm payment options before transferring money'},
- az:{nav:["Ana səhifə", "Xidmətlər", "Haqqımda", "Qiymətlər", "Niyə mən?", "Əlaqə"],eyebrow:"AZEPEREVOD · PEŞƏKAR TƏRCÜMƏ",heroA:"Peşəkar sənəd tərcüməsi",heroB:"şirkətlər və fərdi müştərilər üçün",heroText:"Terminologiyaya, sənədin tərtibatına və müddətlərə diqqətlə yanaşan peşəkar tərcümə layihələri.",order:'Tərcümə sifarişi',explore:'Xidmətlərə baxın',trust1:'Fərdi və korporativ müştərilər üçün tərcümə',trust2:'Hüquq təhsili və praktiki təcrübə',trust3:'Hər sifarişə fərdi yanaşma',servicesK:'SİZƏ NECƏ KÖMƏK EDƏ BİLƏRƏM',servicesTitle:'Vacib işlər üçün tərcümə',servicesText:'Şəxsi sənədlərdən ixtisaslaşmış mətnlərə qədər. Xidməti seçin və qiymət sorğusu göndərin.',services:['Hüquqi tərcümə','Veb-sayt və İT tərcüməsi','Maliyyə tərcüməsi','Bədii tərcümə','Texniki tərcümə','Şəxsi sənədlərin tərcüməsi','Tibbi tərcümə','İşgüzar yazışmalar'],serviceDesc:['Müqavilələr, etibarnamələr, hüquqi sənədlər','Saytlar, tətbiqlər və rəqəmsal məhsullar','Hesabatlar və maliyyə sənədləri','Kitablar, məqalələr və bədii mətnlər','Təlimatlar və texniki sənədlər','Pasportlar, arayışlar və şəhadətnamələr','Tibbi rəylər və sənədlər','İşgüzar məktublar və yazışmalar'],legalTag:"HÜQUQ PRAKTİKASI",legalMore:"Hüquq saytına keçid",legalTitle:"Azərbaycanda hüquqi yardım",legalText:"Azərbaycanda peşəkar hüquqi yardıma ehtiyacınız var? Fəaliyyət göstərən vəkil kimi geniş hüquqi xidmətlər təklif edirəm. Ətraflı məlumat üçün hüquq saytımı ziyarət edin.",aboutK:'TANIŞLIQ',aboutTitle:'Zaur Bayramov',aboutRole:"Azeperevod tərcümə layihəsinin təsisçisi",aboutFacts:['10+ il təcrübə','Kutafin Moskva Dövlət Hüquq Universiteti','LL.M. Chicago','Azərbaycan vəkili'],aboutText:"Salam! Mənim adım Zaur Bayramovdur. Mən bizneslərə və fərdi müştərilərə dil maneələrini aşmağa kömək edən təcrübəli tərcüməçi və mütəxəssisləri birləşdirən Azeperevod tərcümə layihəsinin təsisçisiyəm.\n\nOn ildən artıqdır ki, peşəkar tərcümə ilə məşğulam, tərcüməçilərlə səmərəli əməkdaşlıq qurur və müxtəlif mürəkkəblikdə layihələri əlaqələndirirəm. Bu müddətdə MDB, Avropa və digər regionlardan onlarla tərcümə bürosu və agentliyi ilə uzunmüddətli əməkdaşlıq yaratmışıq. Dəqiqlik, detallara diqqət, məsuliyyət və razılaşdırılmış müddətlərə riayət bizim işimizin əsasını təşkil edir.\n\nƏlavə üstünlüyüm peşəkar hüquq təcrübəmdir. Bakı Dövlət Universitetində hüquq təhsili almış, O. Y. Kutafin adına Moskva Dövlət Hüquq Universitetində magistraturanı bitirmiş və ABŞ-ın Çikaqo şəhərində hüquq üzrə LL.M. dərəcəsi almışam. Azərbaycan Respublikası Vəkillər Kollegiyasının üzvüyəm və biznes aviasiyası sahəsində aparıcı hüquqşünas kimi çalışıram.\n\nTərcümə təcrübəsi, hüquqi biliklər və layihə idarəetməsi mənə terminologiyaya, məna dəqiqliyinə və sənədlərin tərtibat keyfiyyətinə xüsusi diqqət yetirməyə imkan verir. Hər layihənin düzgün təşkil edilməsində və nəticənin müştərinin gözləntilərinə uyğun olmasında şəxsən maraqlıyam.\n\nAzeperevod — nəticəyə şəxsi məsuliyyət, etibarlı komanda və hər mətnə peşəkar yanaşmadır.",aboutNote:'Mətn köhnə sayta əsaslanır. Tərcümeyi-hal, hazırkı vəzifə və təcrübə dərc edilməzdən əvvəl təsdiqlənməlidir.',aboutImage:'Zaurun yeni fotosu burada yerləşdiriləcək',pricingK:'ŞƏFFAF ŞƏRTLƏR',pricingTitle:'Tərcümə qiymətləri',pricingIntro:"Dil və istiqamət üzrə tərcümə qiymətləri standart səhifəyə hesablanır.",priceLang:'Dil / istiqamət',priceFrom:'Bu dildən tərcümə',priceTo:'Bu dilə tərcümə',page:'RUB/səh.',pageRule:'Bir hesab səhifəsi boşluqlarla birlikdə 1800 simvoldur.',discount:'Azərbaycan dili üzrə 20 səhifə və daha çox sifarişə 10% endirim.',extras:'Əlavə ödənişlər',handwritten:'Əlyazma mətn',urgent:'Təcili sifariş',extraRate:'+50%',legalPricing:'Hüquqi xidmətlər',byAgreement:'Razılaşma əsasında',legalNote:'Dövlət rüsumları, poçt, nəqliyyat və digər xərclər daxil deyil.',priceWarning:'Qiymətlər əvvəlki saytdan götürülüb və dərc edilməzdən əvvəl təsdiqlənməlidir.',clientsK:'PEŞƏKAR ƏMƏKDAŞLIQ',clientsTitle:'Mənə etibar edirlər',clientsText:'Müxtəlif ölkələrdən tərcümə büroları və şirkətlərlə əməkdaşlıq təcrübəsi.',whyK:"NİYƏ AZEPEREVOD",whyTitle:"Niyə mənimlə işləməlisiniz",whyHeadings:["10 ildən artıq təcrübə", "Hüquqi dəqiqlik", "Sənəd formatının qorunması", "Etibarlı komanda və müddətlər"],why:["Tərcümə fəaliyyəti, layihələrin təşkili və ixtisaslaşmış terminologiya sahəsində dərin bilik. Oturuşmuş proseslər və məsuliyyətli yanaşma keyfiyyətli nəticəyə kömək edir.", "Hüquq təhsilim və vəkil statusum müqavilələr, nizamnamələr və məhkəmə qərarlarında terminologiya və məna dəqiqliyinə diqqətlə yanaşmağa imkan verir.", "Hazır tərcümədə orijinal sənədin strukturu — cədvəllər, siyahılar, abzaslar və tərtibat qorunur.", "Yoxlanmış tərcüməçilərlə işləyir və layihələri şəxsən əlaqələndirirəm. Bu, böyük həcmli işləri təşkil etməyə, razılaşdırılmış müddətlərə əməl etməyə və mümkün olduqda işi daha tez təhvil verməyə kömək edir."],lettersK:'TÖVSİYƏLƏR',lettersTitle:'Tövsiyə məktubları',lettersText:'Peşəkar əməkdaşlığa dair tövsiyə və minnətdarlıq məktubları.',lettersSoon:'Tövsiyə sənədləri yenilənəcək',paymentsK:'ÖDƏNİŞ',paymentsTitle:'Ödəniş üsulları',paymentsNote:"Mövcud ödəniş üsulları. Təfərrüatlar sifarişdən əvvəl razılaşdırılır.",contactK:'ƏLAQƏ',contactTitle:'Tapşırığınız barədə yazın',contactText:'Sənədi, dil cütünü və istədiyiniz müddəti təsvir edin. Əsas əlaqə üsulu e-poçtdur.',name:'Adınız',email:'E-poçtunuz',message:'Mesaj',messageHint:'Məsələn: rus dilindən Azərbaycan dilinə müqavilə tərcüməsi…',send:'E-poçt hazırlayın',mailNotice:'Düymə hazır mətnlə e-poçt proqramınızı açır. Məktubu özünüz göndərirsiniz. Birbaşa göndəriş sonradan əlavə oluna bilər.',contactDetails:'Əlaqə məlumatları',location:'Ünvan',consent:'Sorğuma cavab verilməsi üçün məlumatlarımın işlənməsinə razıyam',formErr:'Ad, düzgün e-poçt, mesaj və razılıq daxil edin.',cookieTitle:'Cookie seçimləri',cookieText:'Yalnız zəruri brauzer parametrləri istifadə olunur. Analitika hələ qoşulmayıb.',essential:'Yalnız zəruri',accept:'Hamısını qəbul et',settings:'Tənzimləmələr',save:'Seçimi yadda saxla',analytics:'Gələcəkdə analitika əlavə edilərsə, icazə ver',privacy:'Məxfilik',privacyTitle:'Məxfilik',privacyBody:'E-poçtla göndərdiyiniz məlumatlar sorğunuza cavab vermək üçün istifadə olunur. Məxfi sənədləri göndərməzdən əvvəl təhlükəsiz ötürmə üsulunu təsdiqləyin. Bu versiyada analitika izləyiciləri yoxdur. Cookie seçimləri brauzerinizdə saxlanılır.',close:'Bağla',footer:"Şirkətlər və fərdi müştərilər üçün peşəkar sənəd tərcüməsi",rights:'Bütün hüquqlar qorunur',menu:'Menyunu aç',toTop:'Yuxarı',scroll:'Davam etmək üçün aşağı sürüşdürün',paymentCheck:'Ödəniş etməzdən əvvəl üsulları dəqiqləşdirin'}
+  ru: {
+    nav: ["Главная", "Услуги", "Обо мне", "Тарифы", "Почему я?", "Контакты"],
+    eyebrow: "AZEPEREVOD · ПРОФЕССИОНАЛЬНЫЕ ПЕРЕВОДЫ",
+    heroA: "Профессиональные переводы",
+    heroB: "документов для бизнеса и частных лиц",
+    heroText: "Переводческие проекты с вниманием к терминологии, оформлению и срокам.",
+    order: "Заказать перевод",
+    explore: "Посмотреть услуги",
+    servicesK: "ЧЕМ Я МОГУ ПОМОЧЬ",
+    servicesTitle: "Услуги",
+    services: [
+      "Юридический перевод",
+      "Перевод сайтов (IT)",
+      "Финансовый перевод",
+      "Художественный перевод",
+      "Технический перевод",
+      "Перевод личных документов",
+      "Медицинский перевод",
+      "Коммерческая корреспонденция"
+    ],
+    serviceDesc: [
+      "Договоры, уставы, доверенности, корпоративные и судебные документы",
+      "Сайты, мобильные приложения, интерфейсы и цифровые продукты",
+      "Бухгалтерская отчётность, аудиторские заключения, банковские и налоговые документы",
+      "Книги, статьи, публикации и литературные тексты",
+      "Инструкции, спецификации, чертежи и проектная документация",
+      "Паспорта, свидетельства, дипломы и справки",
+      "Врачебные заключения, выписки, справки и результаты обследований",
+      "Деловая переписка, коммерческие предложения и официальные запросы"
+    ],
+    legalTag: "ЮРИДИЧЕСКАЯ ПРАКТИКА",
+    legalMore: "Перейти на юридический сайт",
+    legalTitle: "Юридическая помощь в Азербайджане",
+    aboutTitle: "Заур Байрамов — основатель Azeperevod",
+    aboutRole: "Основатель переводческого сервиса Azeperevod",
+    aboutFacts: [
+      "Более 11 лет опыта",
+      "LL.M., Чикаго, США (Chicago-Kent College of Law)",
+      "LL.M., Москва (МГЮА имени О. Е. Кутафина)",
+      "Адвокат, член Коллегии адвокатов Азербайджанской Республики"
+    ],
+    aboutText: "Приветствую вас! Меня зовут Заур Байрамов. Я основатель Azeperevod — переводческого сервиса, который объединяет опытных лингвистов и профильных редакторов, помогая бизнесу и частным клиентам уверенно работать с документами на любых языках.\n\nБолее 11 лет я занимаюсь профессиональными переводами, руковожу проектами любой сложности и работаю с проверенной командой специалистов. За это время я выстроил долгосрочное партнёрство с десятками переводческих агентств и корпоративных клиентов из стран СНГ, Европы и других регионов мира. В основе моей работы — точность, внимание к деталям, ответственность за каждый заказ и строгое соблюдение сроков.\n\nМоё ключевое преимущество — практический юридический опыт. Я окончил юридический факультет Бакинского государственного университета, магистратуру Московского государственного юридического университета имени О. Е. Кутафина и получил степень магистра права (LL.M.) в Chicago-Kent College of Law (Чикаго, США). Я — адвокат, член Коллегии адвокатов Азербайджанской Республики, и действующий ведущий юрист в компании, работающей в сфере бизнес-авиации.\n\nСочетание переводческого опыта, глубокой юридической практики и навыков управления проектами позволяет мне обеспечивать безупречную точность терминологии, верную передачу правового смысла и аккуратное оформление каждого документа. Я лично курирую каждый заказ, чтобы результат в точности соответствовал задачам клиента.\n\nAzeperevod — это персональная ответственность за результат, надёжная команда и профессиональный подход к каждому тексту.",
+    pricingTitle: "Тарифы",
+    pricingIntro: "Стоимость перевода зависит от языка и направления. Цены указаны за одну учётную страницу.",
+    priceLang: "Язык / направление",
+    priceFrom: "Перевод с языка",
+    priceTo: "Перевод на язык",
+    page: "руб./стр.",
+    pageRule: "Учётная страница — 1 800 знаков с пробелами.",
+    discount: "Скидка 10% при заказе перевода с/на азербайджанский язык объёмом от 20 страниц.",
+    handwritten: "Рукописный текст",
+    urgent: "Срочный заказ",
+    extraRate: "+50% к цене",
+    whyTitle: "Почему выбирают меня",
+    whyHeadings: [
+      "Более 11 лет опыта",
+      "Юридическая точность",
+      "Сохранение формата документов",
+      "Надёжная команда и соблюдение сроков"
+    ],
+    why: [
+      "Глубокое понимание специфики отрасли, отлаженные рабочие процессы и чёткая организация проектов гарантируют стабильно высокое качество каждого перевода.",
+      "Юридическое образование и статус адвоката позволяют точно передавать правовой смысл и терминологию договоров, уставов, корпоративных и судебных документов.",
+      "Готовый перевод полностью повторяет структуру оригинала: таблицы, списки, абзацы и оформление — документ сразу готов к работе.",
+      "Я сотрудничаю с проверенными лингвистами и лично координирую каждый проект. Это позволяет оперативно переводить большие объёмы документов, строго соблюдать согласованные сроки и по возможности сдавать заказы раньше дедлайна."
+    ],
+    paymentsTitle: "Способы оплаты",
+    termsTitle: "Условия использования",
+    termsBody: "1. Общие положения. Настоящий веб-сайт azeperevod.com управляется Зауром Байрамовым (основателем переводческого сервиса Azeperevod, Баку, Азербайджанская Республика). Все материалы, описания услуг и тарифы, размещённые на сайте, носят исключительно информационный характер и не являются публичной офертой в смысле Гражданского кодекса Азербайджанской Республики.\n\n2. Порядок согласования услуг. Окончательный объём работ, стоимость, сроки исполнения, формат сдачи и порядок передачи материалов согласовываются с заказчиком в индивидуальном порядке до начала выполнения перевода. Направление запроса или документов не означает автоматического заключения договора до получения явного подтверждения со стороны исполнителя.\n\n3. Разграничение переводческих и юридических услуг. Информация на сайте azeperevod.com относится исключительно к услугам перевода и не является юридической консультацией. Юридические и адвокатские услуги оказываются отдельно на основании индивидуального соглашения (подробнее — на сайте yuristvbaku.com).\n\n4. Интеллектуальная собственность. Тексты, структура, дизайн и иные элементы сайта защищены законодательством об авторском праве. Копирование и коммерческое использование материалов без предварительного письменного согласия правообладателя не допускаются.\n\n5. Применимое право и контакты. Использование настоящего сайта регулируется законодательством Азербайджанской Республики. По всем вопросам, связанным с услугами и настоящими Условиями, вы можете обратиться по адресу info@azeperevod.com или по телефону +994 50 526-77-37.",
+    privacyTitle: "Политика конфиденциальности и использования cookies",
+    privacyBody: "1. Оператор персональных данных. Обработку персональных данных в рамках работы сайта azeperevod.com осуществляет Заур Байрамов (Баку, Азербайджанская Республика; e-mail: info@azeperevod.com). Обработка данных ведётся в соответствии с Законом Азербайджанской Республики «О персональных данных» и с учётом общепризнанных международных стандартов защиты данных (включая принципы GDPR для клиентов из ЕС и ЕЭЗ).\n\n2. Какие данные обрабатываются. Сайт не содержит форм сбора данных и не требует регистрации. Мы обрабатываем только те сведения, которые вы добровольно направляете нам по электронной почте или в мессенджерах (имя, контактные данные, переписку и документы для перевода) исключительно в целях расчёта стоимости, исполнения заказа и деловой коммуникации. При посещении сайта хостинг-провайдер может автоматически обрабатывать технические данные запроса (включая IP-адрес, тип браузера и время обращения) для обеспечения работоспособности, информационной безопасности и автоматического выбора языка сайта.\n\n3. Файлы cookies и аналитика. Сайт azeperevod.com не использует рекламные трекеры, маркетинговые cookies или сторонние системы поведенческой аналитики. Могут применяться исключительно технически необходимые файлы cookies или локальное хранилище браузера для запоминания выбранного вами языка интерфейса.\n\n4. Конфиденциальность документов и меры предосторожности. Все материалы, передаваемые заказчиками, рассматриваются как строго конфиденциальные и передаются привлечённым лингвистам исключительно в объёме, необходимом для выполнения заказа, при соблюдении обязательств о неразглашении. Рекомендуем не направлять копии паспортов, медицинские заключения и иные особо чувствительные документы до согласования безопасного способа передачи.\n\n5. Сроки хранения и ваши права. Персональные данные и рабочие файлы хранятся не дольше, чем необходимо для выполнения заказа, ведения деловой переписки и соблюдения требований законодательства. Вы вправе в любой момент запросить доступ к своим данным, их уточнение, ограничение обработки или удаление, направив обращение на info@azeperevod.com.\n\n6. Внешние ссылки. Сайт может содержать ссылки на сторонние ресурсы (мессенджеры, платёжные сервисы, юридический сайт), на которые распространяются их собственные политики конфиденциальности.",
+    accessTitle: "Заявление о доступности сайта",
+    accessBody: "Наш подход. Мы стремимся обеспечить удобный, понятный и равный доступ к сайту azeperevod.com для всех посетителей, включая пользователей навигации с клавиатуры и вспомогательных технологий.\n\nСтандарты. При проектировании и поддержке сайта мы ориентируемся на международные рекомендации по доступности веб-контента WCAG 2.2 (уровень AA) в части читабельности текста, цветового контраста и логической структуры страниц. Работа по улучшению доступности ведётся на постоянной основе.\n\nОбратная связь. Если вы столкнулись с затруднениями при использовании сайта или вам требуется информация в альтернативном формате, пожалуйста, сообщите нам по адресу info@azeperevod.com или по телефону +994 50 526-77-37, указав страницу и суть проблемы. Мы оперативно предложим удобный способ получения нужных сведений.",
+    cookieTitle: "Политика конфиденциальности и использования cookies",
+    cookieText: "",
+    close: "Закрыть",
+    footer: "Профессиональные переводы документов для бизнеса и частных лиц",
+    rights: "Все права защищены.",
+    menu: "Открыть меню",
+    toTop: "Наверх"
+  },
+  en: {
+    nav: ["Home", "Services", "About", "Rates", "Why Me?", "Contact"],
+    eyebrow: "AZEPEREVOD · PROFESSIONAL TRANSLATION",
+    heroA: "Professional Document Translation",
+    heroB: "for Businesses and Individuals",
+    heroText: "Professional translation projects with attention to terminology, formatting and deadlines.",
+    order: "Request a translation",
+    explore: "Explore services",
+    servicesK: "HOW I CAN HELP",
+    servicesTitle: "Services",
+    services: [
+      "Legal Translation",
+      "Website & IT Localization",
+      "Financial Translation",
+      "Literary Translation",
+      "Technical Translation",
+      "Personal Documents",
+      "Medical Translation",
+      "Business Correspondence"
+    ],
+    serviceDesc: [
+      "Contracts, bylaws, powers of attorney, corporate and court documents",
+      "Websites, mobile apps, interfaces, and digital products",
+      "Financial statements, audit reports, banking and tax documents",
+      "Books, articles, publications, and editorial texts",
+      "Manuals, specifications, drawings, and engineering documentation",
+      "Passports, certificates, diplomas, and official records",
+      "Medical reports, discharge summaries, certificates, and test results",
+      "Business emails, commercial proposals, and official inquiries"
+    ],
+    legalTag: "LEGAL PRACTICE",
+    legalMore: "Visit Legal Website",
+    legalTitle: "Legal Assistance in Azerbaijan",
+    aboutTitle: "Zaur Bayramov — Founder of Azeperevod",
+    aboutRole: "Founder of Azeperevod",
+    aboutFacts: [
+      "Over 11 Years of Experience",
+      "LL.M., Chicago, USA (Chicago-Kent College of Law)",
+      "LL.M., Moscow (Kutafin Moscow State Law University)",
+      "Licensed Attorney, Bar Association of the Republic of Azerbaijan"
+    ],
+    aboutText: "Welcome! My name is Zaur Bayramov. I am the founder of Azeperevod, a translation service bringing together experienced linguists and subject-matter editors to help businesses and private clients work seamlessly with documents in any language.\n\nFor over 11 years, I have provided professional translation services, managed projects of every complexity, and built a trusted team of specialists. My core focus is the Azerbaijani and Russian-speaking markets — I provide direct translations to and from Russian and Azerbaijani across a wide range of world languages. Over this time, I have established long-term partnerships with dozens of translation agencies and corporate clients across the CIS, Europe, and worldwide. My work is built on precision, attention to detail, full accountability for every order, and strict adherence to deadlines.\n\nMy key advantage is hands-on legal expertise. I graduated from the Faculty of Law at Baku State University, earned a Master of Laws from Kutafin Moscow State Law University, and hold an LL.M. degree from Chicago-Kent College of Law (Chicago, USA). I am a licensed attorney, a member of the Bar Association of the Republic of Azerbaijan, and currently serve as Lead Legal Counsel at a company operating in the business aviation sector.\n\nCombining translation expertise, active legal practice, and project management enables me to deliver exact terminology, faithful legal meaning, and clean document formatting on every assignment. I personally oversee every project so the final result aligns precisely with each client's goals.\n\nAzeperevod stands for personal accountability, a vetted team, and a disciplined professional approach to every text.",
+    pricingTitle: "Rates",
+    pricingIntro: "Base languages: English, Russian, and Azerbaijani. Final pricing depends on the language pair and direction. Rates are listed per standard page.",
+    priceLang: "Language / Direction",
+    priceFrom: "From Language",
+    priceTo: "Into Language",
+    page: "RUB/page",
+    pageRule: "Standard page — 1,800 characters with spaces.",
+    discount: "10% discount on Azerbaijani translation orders of 20+ pages.",
+    handwritten: "Handwritten text",
+    urgent: "Urgent order",
+    extraRate: "+50%",
+    whyTitle: "Why Choose Me",
+    whyHeadings: [
+      "Over 11 Years of Experience",
+      "Legal Precision",
+      "Format Preservation",
+      "Reliable Team & On-Time Delivery"
+    ],
+    why: [
+      "Deep knowledge of the translation industry, streamlined workflows, and disciplined project coordination ensure consistently high quality on every translation.",
+      "Formal legal education and bar admission enable accurate rendering of legal meaning and terminology in contracts, corporate bylaws, and court decisions.",
+      "Every completed translation mirrors the original layout — tables, lists, paragraphs, and styling — ready for immediate use.",
+      "I work with vetted linguists and personally coordinate every project, allowing us to handle high-volume orders efficiently, meet agreed deadlines, and deliver ahead of schedule whenever possible."
+    ],
+    paymentsTitle: "Payment Methods",
+    termsTitle: "Terms of Use",
+    termsBody: "1. General Information. This website (azeperevod.com) is operated by Zaur Bayramov, founder of the Azeperevod translation service (Baku, Republic of Azerbaijan). All descriptions, service overviews, and listed rates on this website are provided for general informational purposes only and do not constitute a binding public offer under the Civil Code of the Republic of Azerbaijan.\n\n2. Service Engagement. Exact scope of work, final pricing, turnaround times, formatting requirements, and document delivery procedures are agreed upon individually prior to starting any assignment. Submitting an inquiry or sample documents does not create a binding service contract until explicitly confirmed.\n\n3. Separation of Translation and Legal Services. The content of azeperevod.com pertains exclusively to translation services and does not constitute legal advice. Legal representation and advisory services are provided separately under an individual engagement agreement (please visit yuristvbaku.com for details).\n\n4. Intellectual Property. All texts, layout, design elements, and branding on this website are protected under applicable copyright law and may not be reproduced or used commercially without prior written consent.\n\n5. Governing Law & Contact. Use of this website is governed by the laws of the Republic of Azerbaijan. For any inquiries regarding our services or these Terms, please contact info@azeperevod.com or +994 50 526-77-37.",
+    privacyTitle: "Privacy & Cookies Policy",
+    privacyBody: "1. Data Controller. Personal data processing in connection with azeperevod.com is carried out by Zaur Bayramov (Baku, Republic of Azerbaijan; email: info@azeperevod.com). Data is processed in compliance with the Law of the Republic of Azerbaijan \"On Personal Data\" and in alignment with internationally recognized data protection standards (including GDPR principles for clients in the EU/EEA).\n\n2. Data We Process. This website does not use account registration or embedded data-collection forms. We process only the information you voluntarily provide via email or messaging apps (such as your name, contact details, correspondence, and documents for translation) solely to prepare quotes, perform agreed services, and communicate with you. When you access the website, our hosting provider may automatically process technical connection data (including IP address, browser type, and access timestamp) strictly to ensure site operation, security, and region-based language selection.\n\n3. Cookies & Analytics. azeperevod.com does not use advertising trackers, marketing cookies, or third-party behavioral analytics. Only strictly necessary technical cookies or browser local storage may be used to remember your selected interface language.\n\n4. Document Confidentiality & Precautions. All client materials are treated as strictly confidential and shared with vetted linguists only to the extent necessary to complete the assignment under confidentiality obligations. Please refrain from sending passport copies, medical records, or other highly sensitive documents until a secure transfer method has been agreed upon.\n\n5. Retention & Your Rights. Personal data and project files are retained no longer than necessary to fulfill the assignment, maintain business correspondence, and comply with legal obligations. You may request access to, correction of, restriction of, or deletion of your personal data at any time by writing to info@azeperevod.com.\n\n6. External Links. This website may contain links to third-party platforms (such as messaging apps, payment providers, or our legal practice website), each governed by its own privacy policy.",
+    accessTitle: "Accessibility Statement",
+    accessBody: "Our Commitment. We are committed to making azeperevod.com accessible and user-friendly for all visitors, including people using keyboard navigation and assistive technologies.\n\nStandards. We aim to follow the Web Content Accessibility Guidelines (WCAG) 2.2, Level AA, focusing on clear typography, color contrast, and logical content structure, and we continuously work to improve accessibility across the site.\n\nFeedback. If you experience any difficulty accessing content on this website or need information in an alternative format, please contact us at info@azeperevod.com or +994 50 526-77-37 with a brief description of the page and issue. We will promptly provide an accessible alternative.",
+    cookieTitle: "Privacy & Cookies Policy",
+    cookieText: "",
+    close: "Close",
+    footer: "Professional Document Translation for Businesses and Individuals",
+    rights: "All rights reserved.",
+    menu: "Open menu",
+    toTop: "Back to top"
+  },
+  az: {
+    nav: ["Əsas səhifə", "Xidmətlər", "Haqqımda", "Tariflər", "Niyə mən?", "Əlaqə"],
+    eyebrow: "AZEPEREVOD · PEŞƏKAR TƏRCÜMƏ",
+    heroA: "Biznes və fərdi müştərilər üçün",
+    heroB: "peşəkar sənəd tərcüməsi",
+    heroText: "Terminologiyaya, sənədin tərtibatına və müddətlərə diqqətlə yanaşan peşəkar tərcümə layihələri.",
+    order: "Tərcümə sifarişi",
+    explore: "Xidmətlərə baxın",
+    servicesK: "SİZƏ NECƏ KÖMƏK EDƏ BİLƏRƏM",
+    servicesTitle: "Xidmətlər",
+    services: [
+      "Hüquqi tərcümə",
+      "Saytların tərcüməsi (IT)",
+      "Maliyyə tərcüməsi",
+      "Bədii tərcümə",
+      "Texniki tərcümə",
+      "Şəxsi sənədlərin tərcüməsi",
+      "Tibbi tərcümə",
+      "Kommersiya yazışmaları"
+    ],
+    serviceDesc: [
+      "Müqavilələr, nizamnamələr, etibarnamələr, korporativ və məhkəmə sənədləri",
+      "Veb-saytlar, mobil tətbiqlər, interfeyslər və rəqəmsal məhsullar",
+      "Mühasibat hesabatları, audit rəyləri, bank və vergi sənədləri",
+      "Kitablar, məqalələr, nəşrlər və ədəbi mətnlər",
+      "Təlimatlar, spesifikasiyalar, çertyojlar və layihə sənədləri",
+      "Pasportlar, şəhadətnamələr, diplomlar və arayışlar",
+      "Həkim rəyləri, çıxarışlar, arayışlar və müayinə nəticələri",
+      "İşgüzar yazışmalar, kommersiya təklifləri və rəsmi sorğular"
+    ],
+    legalTag: "HÜQUQİ PRAKTİKA",
+    legalMore: "Hüquq saytına keç",
+    legalTitle: "Azərbaycanda hüquqi yardım",
+    aboutTitle: "Zaur Bayramov — Azeperevod-un təsisçisi",
+    aboutRole: "Azeperevod tərcümə xidmətinin təsisçisi",
+    aboutFacts: [
+      "11 ildən artıq təcrübə",
+      "LL.M., Çikaqo, ABŞ (Chicago-Kent College of Law)",
+      "LL.M., Moskva (O. Y. Kutafin adına Moskva Dövlət Hüquq Universiteti)",
+      "Vəkil, Azərbaycan Respublikası Vəkillər Kollegiyasının üzvü"
+    ],
+    aboutText: "Sizi salamlayıram! Mənim adım Zaur Bayramovdur. Mən təcrübəli dilçiləri və ixtisaslaşmış redaktorları bir araya gətirən, biznes və fərdi müştərilərə istənilən dildə sənədlərlə inamla işləməyə kömək edən Azeperevod tərcümə xidmətinin təsisçisiyəm.\n\n11 ildən artıqdır ki, peşəkar tərcümə fəaliyyəti ilə məşğul olur, istənilən mürəkkəblikdə layihələrə rəhbərlik edir və sınanmış mütəxəssislər komandası ilə çalışıram. Bu müddət ərzində MDB ölkələri, Avropa və dünyanın digər regionlarından olan onlarla tərcümə agentliyi və korporativ müştəri ilə uzunmüddətli tərəfdaşlıq qurmuşam. İşimin əsasında dəqiqlik, detallara diqqət, hər bir sifarişə görə məsuliyyət və müddətlərə ciddi riayət dayanır.\n\nƏsas üstünlüyüm praktiki hüquq təcrübəmdir. Bakı Dövlət Universitetinin hüquq fakültəsini, O. Y. Kutafin adına Moskva Dövlət Hüquq Universitetinin magistraturasını bitirmiş və ABŞ-ın Çikaqo şəhərində yerləşən Chicago-Kent College of Law ali məktəbində hüquq magistri (LL.M.) dərəcəsi almışam. Mən Azərbaycan Respublikası Vəkillər Kollegiyasının üzvü olan vəkiləm və hazırda biznes aviasiyası sahəsində fəaliyyət göstərən şirkətdə aparıcı hüquqşünas kimi çalışıram.\n\nTərcümə təcrübəsi, dərin hüquqi praktika və layihə idarəetmə bacarıqlarının vəhdəti mənə terminologiyanın qüsursuz dəqiqliyini, hüquqi mənanın düzgün ötürülməsini və hər bir sənədin səliqəli tərtibatını təmin etməyə imkan verir. Nəticənin müştərinin tələblərinə tam uyğun olması üçün hər bir sifarişə şəxsən nəzarət edirəm.\n\nAzeperevod — nəticəyə görə fərdi məsuliyyət, etibarlı komanda və hər bir mətnə peşəkar yanaşma deməkdir.",
+    pricingTitle: "Tariflər",
+    pricingIntro: "Baza dili: Azərbaycan dili. Tərcümənin dəyəri dildən və istiqamətdən asılıdır. Qiymətlər bir şərti səhifə üçün göstərilmişdir.",
+    priceLang: "Dil / istiqamət",
+    priceFrom: "Dildən tərcümə",
+    priceTo: "Dilə tərcümə",
+    page: "RUB/səh.",
+    pageRule: "Şərti səhifə — boşluqlarla birlikdə 1 800 işarə.",
+    discount: "Azərbaycan ↔ rus dili üzrə 20 səhifədən yuxarı sifarişlərə 10% endirim tətbiq olunur.",
+    handwritten: "Əlyazma mətn",
+    urgent: "Təcili sifariş",
+    extraRate: "Qiymətə +50%",
+    whyTitle: "Niyə məni seçirlər",
+    whyHeadings: [
+      "11 ildən artıq təcrübə",
+      "Hüquqi dəqiqlik",
+      "Sənəd formatının qorunması",
+      "Etibarlı komanda və müddətlərə riayət"
+    ],
+    why: [
+      "Sahənin incəliklərini dərindən bilmək, qurulmuş iş prosesləri və layihələrin dəqiq təşkili hər bir tərcümənin sabit yüksək keyfiyyətinə zəmanət verir.",
+      "Hüquq təhsili və vəkil statusu müqavilələrin, nizamnamələrin, korporativ və məhkəmə sənədlərinin hüquqi mənasını və terminologiyasını dəqiq ötürməyə imkan verir.",
+      "Hazır tərcümə orijinalın strukturunu tam təkrarlayır: cədvəllər, siyahılar, abzaslar və tərtibat qorunur — sənəd dərhal istifadəyə hazırdır.",
+      "Sınanmış dilçilərlə əməkdaşlıq edir və hər bir layihəni şəxsən koordinasiya edirəm. Bu, böyük həcmli sənədləri operativ tərcümə etməyə, razılaşdırılmış müddətlərə ciddi əməl etməyə və imkan daxilində sifarişləri vaxtından əvvəl təhvil verməyə şərait yaradır."
+    ],
+    paymentsTitle: "Ödəniş üsulları",
+    termsTitle: "İstifadə şərtləri",
+    termsBody: "1. Ümumi müddəalar. Bu veb-sayt (azeperevod.com) Azeperevod tərcümə xidmətinin təsisçisi Zaur Bayramov (Bakı, Azərbaycan Respublikası) tərəfindən idarə olunur. Saytda yerləşdirilmiş bütün məlumatlar, xidmət təsvirləri və tariflər yalnız məlumat xarakteri daşıyır və Azərbaycan Respublikasının Mülki Məcəlləsi mənasında ümumi (kütləvi) oferta hesab edilmir.\n\n2. Xidmətlərin razılaşdırılması qaydası. İşlərin dəqiq həcmi, yekun dəyəri, icra müddəti, tərtibat formatı və sənədlərin ötürülmə qaydası tərcüməyə başlanmazdan əvvəl sifarişçi ilə fərdi qaydada razılaşdırılır. Sorğunun və ya sənədlərin göndərilməsi icraçının açıq təsdiqi olmadan avtomatik olaraq müqavilənin bağlanması demək deyil.\n\n3. Tərcümə və hüquqi xidmətlərin fərqləndirilməsi. azeperevod.com saytındakı məlumatlar yalnız tərcümə xidmətlərinə aiddir və hüquqi məsləhət hesab edilmir. Hüquqi və vəkil xidmətləri ayrıca fərdi razılaşma əsasında göstərilir (ətraflı məlumat üçün: yuristvbaku.com).\n\n4. Əqli mülkiyyət. Saytdakı mətnlər, struktur, dizayn və digər elementlər müəlliflik hüququ haqqında qanunvericiliklə qorunur. Hüquq sahibinin əvvəlcədən yazılı razılığı olmadan materialların surətinin çıxarılması və kommersiya məqsədilə istifadəsi qadağandır.\n\n5. Tətbiq olunan hüquq və əlaqə. Bu saytdan istifadə Azərbaycan Respublikasının qanunvericiliyi ilə tənzimlənir. Xidmətlər və bu Şərtlərlə bağlı bütün suallar üzrə info@azeperevod.com elektron poçt ünvanına və ya +994 50 526-77-37 nömrəsinə müraciət edə bilərsiniz.",
+    privacyTitle: "Məxfilik və cookies siyasəti",
+    privacyBody: "1. Fərdi məlumatların operatoru. azeperevod.com saytının fəaliyyəti çərçivəsində fərdi məlumatların işlənilməsini Zaur Bayramov (Bakı, Azərbaycan Respublikası; e-mail: info@azeperevod.com) həyata keçirir. Məlumatların işlənilməsi “Fərdi məlumatlar haqqında” Azərbaycan Respublikasının Qanununa və beynəlxalq məlumatların mühafizəsi standartlarına (o cümlədən Aİ/AİZ müştəriləri üçün GDPR prinsiplərinə) uyğun aparılır.\n\n2. İşlənilən məlumatlar. Saytda qeydiyyat və ya məlumat toplama formaları yoxdur. Biz yalnız elektron poçt və ya messencerlər vasitəsilə könüllü olaraq təqdim etdiyiniz məlumatları (adınız, əlaqə vasitələriniz, yazışmalar və tərcümə üçün sənədlər) yalnız qiymətin hesablanması, sifarişin icrası və işgüzar əlaqə məqsədilə işləyirik. Sayta daxil olduğunuz zaman hostinq provayderi saytın işləkliyini, təhlükəsizliyini və region üzrə dil seçimini təmin etmək üçün texniki sorğu məlumatlarını (IP ünvanı, brauzer növü və giriş vaxtı) avtomatik olaraq işləyə bilər.\n\n3. Cookies faylları və analitika. azeperevod.com saytında reklam trekerləri, marketinq cookies faylları və ya üçüncü tərəf davranış analitikası sistemləri istifadə olunmur. Yalnız seçdiyiniz interfeys dilini yadda saxlamaq üçün texniki cəhətdən zəruri cookies faylları və ya brauzerin lokal yaddaşı tətbiq edilə bilər.\n\n4. Sənədlərin məxfiliyi və ehtiyat tədbirləri. Müştərilər tərəfindən təqdim edilən bütün materiallar ciddi məxfilik şəraitində saxlanılır və cəlb olunmuş dilçilərə yalnız sifarişin icrası üçün zəruri həcmdə, məxfilik öhdəliyinə riayət olunmaqla ötürülür. Təhlükəsiz ötürmə üsulu razılaşdırılmadan əvvəl pasport surətləri, tibbi sənədlər və digər xüsusi həssas materialları göndərməməyinizi tövsiyə edirik.\n\n5. Saxlama müddəti və hüquqlarınız. Fərdi məlumatlar və işçi fayllar sifarişin icrası, işgüzar yazışmaların aparılması və qanunvericiliyin tələblərinə əməl edilməsi üçün zəruri olan müddətdən artıq saxlanılmır. Siz istənilən vaxt info@azeperevod.com ünvanına müraciət edərək fərdi məlumatlarınıza çıxış, onların dəqiqləşdirilməsi, işlənilməsinin məhdudlaşdırılması və ya silinməsi barədə sorğu göndərə bilərsiniz.\n\n6. Kənar keçidlər. Saytda üçüncü tərəf resurslarına (messencerlər, ödəniş xidmətləri, hüquq saytı) keçidlər ola bilər və həmin resurslara onların öz məxfilik siyasətləri şamil edilir.",
+    accessTitle: "Əlçatanlıq bəyanatı",
+    accessBody: "Yanaşmamız. Biz azeperevod.com saytının bütün ziyarətçilər, o cümlədən klaviatura naviqasiyası və köməkçi texnologiyalardan istifadə edən şəxslər üçün rahat, aydın və bərabər əlçatan olmasını təmin etməyə çalışırıq.\n\nStandartlar. Saytın hazırlanması və dəstəklənməsi zamanı mətnin oxunaqlılığı, rəng kontrastı və səhifələrin məntiqi strukturu baxımından beynəlxalq WCAG 2.2 (AA səviyyəsi) tövsiyələrini rəhbər tuturuq və əlçatanlığın təkmilləşdirilməsi üzərində daim çalışırıq.\n\nƏks əlaqə. Saytdakı məlumatlara çıxış zamanı hər hansı çətinliklə qarşılaşsanız və ya məlumatı alternativ formatda əldə etmək istəsəniz, zəhmət olmasa, səhifəni və problemin mahiyyətini qeyd etməklə info@azeperevod.com ünvanına yazın və ya +994 50 526-77-37 nömrəsi ilə əlaqə saxlayın. Sizə operativ şəkildə rahat alternativ təqdim edəcəyik.",
+    cookieTitle: "Məxfilik və cookies siyasəti",
+    cookieText: "",
+    close: "Bağla",
+    footer: "Biznes və fərdi müştərilər üçün peşəkar sənəd tərcüməsi",
+    rights: "Bütün hüquqlar qorunur.",
+    menu: "Menyunu aç",
+    toTop: "Yuxarı"
+  }
 };
-
-// Current implementation: no analytics, advertising or optional cookie storage.
-Object.assign(translations.en, {
- cookieTitle:'Cookies and browser storage',
- cookieText:'This website does not use analytics or advertising trackers and does not set optional cookies. Fonts and images are served with the website. No cookie acceptance is needed for these site features. If tracking services are introduced, this notice and the controls will be updated before they are enabled.',
- privacyBody:'Zaur Bayramov operates AZEPEREVOD. For questions about your information, contact info@azeperevod.ru.\n\nThe inquiry form prepares an email in your email application. It does not send your name, email address or message to a website server. You choose whether to send the email. Information you send is used to respond to your inquiry and discuss the requested services. Your email provider also processes the message under its own terms.\n\nPlease do not send passports, medical records or other sensitive documents before agreeing on a suitable transfer method.\n\nThis website has no analytics or advertising integration. Fonts and images are hosted with the site. The hosting provider may process technical request data, such as IP addresses, for delivery and security. External links open third-party websites with their own privacy practices.\n\nYou can contact info@azeperevod.ru to ask about access, correction or deletion of information you have provided. Applicable legal obligations may affect what can be deleted.',
- mailNotice:'Opens your email app with a prepared message; you send it yourself. If no app opens, email info@azeperevod.ru directly.'
-});
-Object.assign(translations.ru, {
- cookieTitle:'Cookies и хранение данных',
- cookieText:'На сайте нет аналитических и рекламных трекеров; необязательные cookies не устанавливаются. Шрифты и изображения размещены вместе с сайтом. Для этих функций сайта подтверждение cookies не требуется. Если появятся сервисы отслеживания, информация и настройки будут обновлены до их включения.',
- privacyBody:'Сайт AZEPEREVOD ведёт Заур Байрамов. По вопросам ваших данных обращайтесь: info@azeperevod.ru.\n\nФорма запроса подготавливает письмо в вашей почтовой программе. Она не отправляет имя, адрес электронной почты или сообщение на сервер сайта. Вы самостоятельно решаете, отправлять ли письмо. Полученная информация используется для ответа на запрос и обсуждения услуг. Ваш почтовый провайдер также обрабатывает письмо согласно своим условиям.\n\nНе отправляйте паспорта, медицинские документы и другие конфиденциальные материалы до согласования подходящего способа передачи.\n\nНа сайте нет аналитики и рекламных трекеров. Шрифты и изображения размещены вместе с сайтом. Хостинг-провайдер может обрабатывать технические данные запросов, например IP-адреса, для работы и безопасности сайта. Внешние ссылки ведут на сайты с собственными правилами конфиденциальности.\n\nВы можете написать на info@azeperevod.ru с вопросами о доступе, исправлении или удалении предоставленной информации. Применимые правовые обязательства могут ограничивать возможность удаления.',
- mailNotice:'Откроется ваша почтовая программа с подготовленным письмом. Вы отправляете его сами. Если программа не открылась, напишите на info@azeperevod.ru.'
-});
-Object.assign(translations.az, {
- cookieTitle:'Cookies və brauzer yaddaşı',
- cookieText:'Saytda analitika və reklam izləyiciləri yoxdur, əlavə cookies yerləşdirilmir. Şriftlər və şəkillər saytla birlikdə yerləşdirilir. Bu funksiyalar üçün cookies təsdiqi tələb olunmur. İzləmə xidmətləri əlavə edilərsə, məlumat və idarəetmə seçimləri onlar işə salınmazdan əvvəl yenilənəcək.',
- privacyBody:'AZEPEREVOD saytını Zaur Bayramov idarə edir. Məlumatlarınızla bağlı suallar üçün info@azeperevod.ru ünvanına yazın.\n\nSorğu forması e-poçt proqramınızda məktub hazırlayır. Adınız, e-poçt ünvanınız və mesajınız sayt serverinə göndərilmir. Məktubu göndərməyə özünüz qərar verirsiniz. Göndərdiyiniz məlumat sorğunuza cavab vermək və xidmətləri müzakirə etmək üçün istifadə olunur. E-poçt provayderiniz də mesajı öz şərtlərinə uyğun emal edir.\n\nUyğun ötürmə üsulu razılaşdırılmadan pasport, tibbi sənəd və digər məxfi materialları göndərməyin.\n\nSaytda analitika və reklam izləyiciləri yoxdur. Şriftlər və şəkillər saytla birlikdə yerləşdirilir. Hostinq provayderi saytın işləməsi və təhlükəsizliyi üçün IP ünvanı kimi texniki sorğu məlumatlarını emal edə bilər. Xarici keçidlər öz məxfilik qaydaları olan saytlara aparır.\n\nTəqdim etdiyiniz məlumatlara çıxış, düzəliş və ya silinmə barədə info@azeperevod.ru ünvanına müraciət edə bilərsiniz. Tətbiq olunan hüquqi öhdəliklər silinmə imkanına təsir edə bilər.',
- mailNotice:'Hazır məktub e-poçt proqramınızda açılır; onu özünüz göndərirsiniz. Proqram açılmasa, birbaşa info@azeperevod.ru ünvanına yazın.'
-});
-
-// Approved redesign brief: headings and professional credentials.
-Object.assign(translations.ru, {
- servicesTitle:'Услуги', aboutTitle:'Заур Байрамов, основатель переводческого проекта Azeperevod',
- aboutFacts:['11 лет опыта','LL.M. в г. Чикаго, США (Chicago-Kent College of Law)','LL.M. в г. Москва (МГЮА имени О. Е. Кутафина)','Адвокат, член Коллегии адвокатов Азербайджанской Республики'],
- pricingTitle:'Тарифы', whyTitle:'Почему выбирают меня'
-});
-Object.assign(translations.en, {
- servicesTitle:'Services', aboutTitle:'Zaur Bayramov, founder of the Azeperevod translation project',
- aboutFacts:['11 years of experience','LL.M. in Chicago, USA (Chicago-Kent College of Law)','LL.M. in Moscow (Kutafin Moscow State Law University)','Advocate, member of the Azerbaijan Bar Association'],
- pricingTitle:'Rates', whyTitle:'Why choose me'
-});
-Object.assign(translations.az, {
- servicesTitle:'Xidmətlər', aboutTitle:'Zaur Bayramov, Azeperevod tərcümə layihəsinin təsisçisi',
- aboutFacts:['11 il təcrübə','LL.M., Çikaqo, ABŞ (Chicago-Kent College of Law)','LL.M., Moskva (O. Y. Kutafin adına Moskva Dövlət Hüquq Universiteti)','Vəkil, Azərbaycan Respublikası Vəkillər Kollegiyasının üzvü'],
- pricingTitle:'Tariflər', whyTitle:'Niyə məni seçirlər'
-});
-for (const [language, text] of Object.entries(translations)) {
- text.whyHeadings[0]={ru:'11 лет опыта',en:'11 years of experience',az:'11 il təcrübə'}[language];
- text.aboutText=text.aboutText.replace(/Более десяти лет|Больше десяти лет|Более 10 лет/g,'11 лет').replace(/For over ten years|For more than ten years|For over 10 years/gi,'For 11 years').replace(/On ildən artıqdır ki/g,'11 ildir ki');
- text.privacyBody=text.privacyBody.split('\n\n').filter(paragraph=>!(/Форма запроса|The inquiry form|Sorğu forması/.test(paragraph))).join('\n\n');
- text.cookieText += {ru:' Выбранный язык запоминается в необходимом cookie на один год. При первом посещении Netlify использует страну по IP для выбора языка.',en:' Your language choice is remembered in an essential cookie for one year. On your first visit, Netlify uses your IP-derived country to select a language.',az:' Seçdiyiniz dil bir il müddətinə zəruri cookie-də saxlanılır. İlk ziyarətdə Netlify dili seçmək üçün IP əsasında ölkəni müəyyən edir.'}[language];
-}
-
-// Second design iteration: consistent tariff labels in the header.
-translations.ru.nav[3]='Тарифы';
-translations.en.nav[3]='Rates';
-translations.az.nav[3]='Tariflər';
-
-// Final owner-supplied copy and service terms.
-Object.assign(translations.ru, {
-  "extraRate": "+50% к цене",
-  "termsTitle": "Условия использования",
-  "termsBody": "Информация на сайте описывает услуги Azeperevod. Объём работ, стоимость, сроки и порядок передачи документов согласовываются с заказчиком до начала работы. Для обсуждения заказа свяжитесь с Зауром Байрамовым по указанным контактам.",
-  "aboutText": "Приветствую вас! Меня зовут Заур Байрамов. Я основатель переводческого проекта Azeperevod, который объединяет опытных переводчиков и специалистов, помогая бизнесу и частным клиентам преодолевать языковые барьеры.\n\n11 лет я занимаюсь профессиональными переводами, координирую проекты любой сложности и выстраиваю эффективную работу с проверенными лингвистами. За это время налажено долгосрочное партнёрство с десятками переводческих бюро и агентств из стран СНГ, Европы и других регионов мира. В основе моей работы — точность, внимание к деталям, ответственное отношение к каждому заказу и строгое соблюдение сроков.\n\nМоё дополнительное преимущество — профессиональный юридический опыт. Я получил юридическое образование в Бакинском государственном университете, окончил магистратуру Московского государственного юридического университета имени О. Е. Кутафина и получил степень магистра права (LL.M.) в Чикаго, США. Я являюсь членом Коллегии адвокатов Азербайджанской Республики и работаю ведущим юристом в сфере бизнес-авиации.\n\nСочетание переводческого опыта, юридических знаний и навыков управления проектами позволяет мне уделять особое внимание терминологии, смысловой точности и качеству оформления документов. Я лично заинтересован в том, чтобы каждый проект был организован грамотно, а результат соответствовал ожиданиям заказчика.\n\nAzeperevod — это персональная ответственность за результат, проверенная команда и профессиональный подход к каждому тексту.",
-  "why": [
-    "Глубокое понимание специфики переводческой отрасли, отлаженные рабочие процессы и грамотная организация проектов для безупречного качества результата.",
-    "Юридическое образование и адвокатский статус позволяют мне профессионально работать со специализированной документацией, уделяя особое внимание терминологии и точности передачи смысла договоров, уставов и судебных решений.",
-    "Готовый перевод сохраняет структуру оригинала: таблицы, списки, абзацы и оформление документа.",
-    "Я работаю с проверенными лингвистами и лично координирую проекты. Это позволяет организовывать работу над большими объёмами документов, соблюдать согласованные сроки и по возможности сдавать готовые материалы раньше установленного дедлайна."
-  ]
-});
-Object.assign(translations.en, {
-  "extraRate": "+50% to the price",
-  "handwritten": "Handwritten text",
-  "urgent": "Urgent order",
-  "pageRule": "Standard page — 1,800 characters with spaces",
-  "pricingIntro": "Translation rates depend on the language pair and direction. Prices are listed per standard page.",
-  "termsTitle": "Terms of Use",
-  "termsBody": "This website describes Azeperevod services. The scope of work, price, deadlines and document transfer arrangements are agreed with the client before work begins. Contact Zaur Bayramov using the listed contact details to discuss an order.",
-  "aboutFacts": [
-    "11 years of experience",
-    "LL.M. in Chicago, USA (Chicago-Kent College of Law)",
-    "LL.M. in Moscow, Russia (Kutafin Moscow State Law University)",
-    "Attorney-at-Law, Member of the Azerbaijani Bar Association",
-    "Lead Legal Counsel in business aviation"
-  ],
-  "aboutText": "Welcome! My name is Zaur Bayramov. I founded Azeperevod, a translation project bringing together experienced translators and specialists to help businesses and individuals overcome language barriers.\n\nFor 11 years, I have worked in professional translation, established effective relationships with translators and coordinated projects of varying complexity. We have built long-term relationships with dozens of translation bureaus and agencies across the CIS, Europe and other regions. Accuracy, attention to detail, responsibility and meeting agreed deadlines are central to our work.\n\nMy legal background provides an additional advantage. I studied law at Baku State University. My qualifications include an LL.M. in Chicago, USA (Chicago-Kent College of Law), and an LL.M. in Moscow, Russia (Kutafin Moscow State Law University). I am an Attorney-at-Law, Member of the Azerbaijani Bar Association, and work as Lead Legal Counsel in business aviation.\n\nMy combination of translation experience, legal knowledge and project management helps me focus on terminology, accuracy of meaning and document presentation. I take a personal interest in organizing each project effectively and ensuring that the result meets the client's expectations.\n\nAzeperevod stands for personal responsibility for results, a trusted team and a professional approach to every text."
-});
-Object.assign(translations.az, {
-  "heroA": "Şirkətlər və fərdi müştərilər üçün",
-  "heroB": "peşəkar sənəd tərcüməsi",
-  "extraRate": "Qiymətə +50%",
-  "handwritten": "Əlyazma mətni",
-  "urgent": "Təcili sifariş",
-  "pageRule": "Şərti səhifə — boşluqlarla birlikdə 1800 işarə",
-  "pricingIntro": "Tərcümənin dəyəri dildən və istiqamətdən asılıdır. Qiymətlər bir şərti səhifə üçün göstərilib.",
-  "termsTitle": "İstifadə şərtləri",
-  "termsBody": "Bu saytda Azeperevod xidmətləri təsvir olunur. İşin həcmi, qiyməti, müddəti və sənədlərin ötürülmə qaydası işə başlamazdan əvvəl müştəri ilə razılaşdırılır. Sifarişi müzakirə etmək üçün göstərilən əlaqə vasitələri ilə Zaur Bayramova müraciət edin.",
-  "aboutFacts": [
-    "11 il təcrübə",
-    "Çikaqo şəhərində (ABŞ) LL.M. dərəcəsi (Chicago-Kent College of Law)",
-    "Moskva şəhərində LL.M. dərəcəsi (O. E. Kutafin adına Moskva Dövlət Hüquq Universiteti — MGYuA)",
-    "Azərbaycan Respublikası Vəkillər Kollegiyasının üzvü, vəkil",
-    "Biznes aviasiyası sahəsində aparıcı hüquqşünas"
-  ],
-  "aboutText": "Salam! Mənim adım Zaur Bayramovdur. Mən bizneslərə və fərdi müştərilərə dil maneələrini aşmağa kömək edən təcrübəli tərcüməçi və mütəxəssisləri birləşdirən Azeperevod tərcümə layihəsinin təsisçisiyəm.\n\n11 ildir ki, peşəkar tərcümə ilə məşğulam, tərcüməçilərlə səmərəli əməkdaşlıq qurur və müxtəlif mürəkkəblikdə layihələri əlaqələndirirəm. Bu müddətdə MDB, Avropa və digər regionlardan onlarla tərcümə bürosu və agentliyi ilə uzunmüddətli əməkdaşlıq yaratmışıq. Dəqiqlik, detallara diqqət, məsuliyyət və razılaşdırılmış müddətlərə riayət bizim işimizin əsasını təşkil edir.\n\nƏlavə üstünlüyüm peşəkar hüquq təcrübəmdir. Bakı Dövlət Universitetində hüquq təhsili almışam. Təhsilimi Çikaqo şəhərində (ABŞ) LL.M. dərəcəsi (Chicago-Kent College of Law) və Moskva şəhərində LL.M. dərəcəsi (O. E. Kutafin adına Moskva Dövlət Hüquq Universiteti — MGYuA) ilə davam etdirmişəm. Azərbaycan Respublikası Vəkillər Kollegiyasının üzvü, vəkil və biznes aviasiyası sahəsində aparıcı hüquqşünas kimi fəaliyyət göstərirəm.\n\nTərcümə təcrübəsi, hüquqi biliklər və layihə idarəetməsi mənə terminologiyaya, məna dəqiqliyinə və sənədlərin tərtibat keyfiyyətinə xüsusi diqqət yetirməyə imkan verir. Hər layihənin düzgün təşkil edilməsində və nəticənin müştərinin gözləntilərinə uyğun olmasında şəxsən maraqlıyam.\n\nAzeperevod — nəticəyə şəxsi məsuliyyət, etibarlı komanda və hər mətnə peşəkar yanaşmadır."
-});

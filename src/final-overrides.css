@@ -1,0 +1,135 @@
+
+/* ============================================================
+   FINAL PRODUCTION OVERRIDES (Dec 2026)
+   1. Full-height animated ribbon through footer
+   2. Logo +0.5cm top breathing room, no blue border on lang switch
+   3. Flags 20% larger and ~1cm closer together
+   4. Full-width stretched footer, single-line legal links
+   5. Scrollable, responsive legal modals
+   ============================================================ */
+
+/* 1. Let the animated background ribbon flow all the way through the footer */
+.footer {
+  background: transparent !important;
+}
+.payment-section {
+  background: rgba(255, 250, 242, 0.52) !important;
+}
+
+/* 2. Header logo lowered by ~0.5cm (18px) & clean language switcher without blue border */
+.header .brand {
+  padding-top: 18px;
+}
+@media (max-width: 550px) {
+  .header .brand {
+    padding-top: 10px;
+  }
+}
+.header .lang-switch,
+.header .lang-switch a,
+.header .lang-switch a.selected {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+.header .lang-switch a.selected {
+  color: #1b365d;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 3. Flags: ~20% larger and ~1cm closer together */
+.hero .flag-item {
+  width: 96px !important;
+  flex-basis: 96px !important;
+  padding: 10px 6px !important;
+  gap: 8px !important;
+}
+.hero .flag-item img {
+  width: 68px !important;
+  height: 50px !important;
+  object-fit: cover;
+}
+@media (max-width: 550px) {
+  .hero .flag-item {
+    width: 80px !important;
+    flex-basis: 80px !important;
+    padding: 8px 4px !important;
+  }
+  .hero .flag-item img {
+    width: 58px !important;
+    height: 43px !important;
+  }
+}
+
+/* 4. Footer stretched across full width, legal links strictly in one line */
+@media (min-width: 1024px) {
+  .footer-layout {
+    width: calc(100% - 48px) !important;
+    max-width: 1600px !important;
+  }
+  .footer-logo {
+    grid-column: 1 / 3 !important;
+    padding-left: 0 !important;
+  }
+  .footer-address {
+    grid-column: 3 / 7 !important;
+  }
+  .footer-layout .footer-socials {
+    grid-column: 7 / 13 !important;
+    padding-right: 0 !important;
+  }
+  .footer-layout > .footer-email {
+    grid-column: 1 / 4 !important;
+    padding-left: 0 !important;
+    font-weight: 800 !important;
+  }
+  .footer-layout .footer-policies {
+    grid-column: 4 / 10 !important;
+    flex-wrap: nowrap !important;
+    white-space: nowrap !important;
+    justify-content: center !important;
+    gap: 24px !important;
+  }
+  .footer-layout .footer-copyright {
+    grid-column: 10 / 13 !important;
+    padding-right: 0 !important;
+    white-space: nowrap !important;
+    text-align: right !important;
+  }
+}
+
+/* 5. Legal modals: proper height and smooth scrolling on desktop & mobile */
+.modal-back {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 1000 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 20px !important;
+}
+.modal {
+  position: relative !important;
+  width: min(740px, 100%) !important;
+  max-height: min(85vh, 85dvh) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+}
+.modal h2 {
+  flex: 0 0 auto;
+  padding-right: 36px;
+}
+.modal .policy-copy {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  padding-right: 10px !important;
+  line-height: 1.65 !important;
+}
+.modal .policy-copy p {
+  margin-bottom: 14px !important;
+}
