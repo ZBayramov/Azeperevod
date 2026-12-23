@@ -1,6 +1,6 @@
 import React,{useEffect,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {ArrowUpRight,ArrowUp,Menu,X,Scale,Landmark,Clock3,CheckCircle2,Check,BriefcaseBusiness,Gavel,AppWindow,BookOpenText,Cog,ContactRound,Stethoscope,Mails} from 'lucide-react';
+import {ArrowUpRight,ArrowUp,Menu,X,Scale,Landmark,Clock3,CheckCircle2,Check,BriefcaseBusiness,Globe,Feather,Cpu,FileCheck2,Stethoscope} from 'lucide-react';
 import edits from './edits.json';
 import {translations} from './i18n';
 import {contact,prices,paymentMethods,brandLogo} from './data';
@@ -22,12 +22,14 @@ const lang=path.startsWith('/en')?'en':path.startsWith('/az')?'az':'ru';
 const t={...translations[lang], ...edits[lang]};
 const city={ru:'Баку, Азербайджан',en:'Baku, Azerbaijan',az:'Bakı, Azərbaycan'}[lang];
 const ownerName={ru:'Заур Байрамов',en:'Zaur Bayramov',az:'Zaur Bayramov'}[lang];
-const siteEmail='info@azeperevod.com';
+const siteEmail='office@azeperevod.com';
 const labels=['AZ','EN','RU'];
 const languageLinks=['/az/','/en/','/'];
 const ids=['top','services','about','prices','why','contact'];
-const serviceIcons=[Gavel,AppWindow,Landmark,BookOpenText,Cog,ContactRound,Stethoscope,Mails];
-const year=2026;
+const serviceIcons=[Scale,Globe,Landmark,Feather,Cpu,FileCheck2,Stethoscope,BriefcaseBusiness];
+const startYear=2016;
+const currentYear=Math.max(2027,new Date().getFullYear());
+const year=currentYear>startYear?`${startYear}–${currentYear}`:`${startYear}`;
 
 const pricesByLang = {
   ru: [
@@ -39,20 +41,20 @@ const pricesByLang = {
     ['Албанский, арабский, вьетнамский, иврит, индонезийский, каталанский, китайский, корейский, лезгинский, малайский, монгольский, непальский, тайский, татарский, фарси, хинди, японский', '800 руб./стр.', '900 руб./стр.'],
   ],
   en: [
-    ['Azerbaijani', '€4/page', '€5/page'],
-    ['Azerbaijani — literary, IT, technical, and medical translation', '€8/page', '€9/page'],
-    ['French, German, Italian, Russian, Spanish, Ukrainian', '€4/page', '€5/page'],
-    ['Bulgarian, Czech, Estonian, Georgian, Kazakh, Kyrgyz, Latvian, Lithuanian, Polish, Tajik, Turkish, Turkmen, Uzbek', '€6/page', '€7/page'],
-    ['Bosnian, Croatian, Danish, Dutch, Finnish, Greek, Hungarian, Macedonian, Norwegian, Portuguese, Romanian, Serbian, Slovak, Slovenian, Swedish', '€7/page', '€8/page'],
-    ['Albanian, Arabic, Catalan, Chinese, Farsi, Hebrew, Hindi, Indonesian, Japanese, Korean, Lezgian, Malay, Mongolian, Nepali, Tatar, Thai, Vietnamese', '€10/page', '€11/page'],
+    ['Azerbaijani', 'From €18 / $20', 'From €18 / $20'],
+    ['Azerbaijani — literary, IT, technical, and medical translation', 'From €22 / $24', 'From €24 / $26'],
+    ['French, German, Italian, Russian, Spanish, Ukrainian', 'From €15 / $16', 'From €16 / $18'],
+    ['Bulgarian, Czech, Estonian, Georgian, Kazakh, Kyrgyz, Latvian, Lithuanian, Polish, Tajik, Turkish, Turkmen, Uzbek', 'From €18 / $20', 'From €18 / $20'],
+    ['Bosnian, Croatian, Danish, Dutch, Finnish, Greek, Hungarian, Macedonian, Norwegian, Portuguese, Romanian, Serbian, Slovak, Slovenian, Swedish', 'From €20 / $22', 'From €22 / $24'],
+    ['Albanian, Arabic, Catalan, Chinese, Farsi, Hebrew, Hindi, Indonesian, Japanese, Korean, Lezgian, Malay, Mongolian, Nepali, Tatar, Thai, Vietnamese', 'From €24 / $26', 'From €26 / $28'],
   ],
   az: [
-    ['Rus dili', '8 AZN/səh.', '9 AZN/səh.'],
-    ['Rus dili — bədii, IT, texniki və tibbi tərcümə', '12 AZN/səh.', '13 AZN/səh.'],
-    ['Alman, fransız, ingilis, ispan, italyan, ukrayna', '8 AZN/səh.', '9 AZN/səh.'],
-    ['Bolqar, çex, eston, gürcü, latış, litva, özbək, polyak, qazax, qırğız, tacik, türk, türkmən', '10 AZN/səh.', '11 AZN/səh.'],
-    ['Bosniya, danimarka, fin, holland, isveç, macar, makedon, norveç, portuqal, rumın, serb, slovak, sloven, xorvat, yunan', '11 AZN/səh.', '12 AZN/səh.'],
-    ['Alban, çin, ərəb, fars, hind, indoneziya, ivrit, katalan, koreya, ləzgi, malay, monqol, nepal, tay, tatar, vyetnam, yapon', '17 AZN/səh.', '19 AZN/səh.'],
+    ['Rus dili', '8 AZN-dən', '9 AZN-dən'],
+    ['Rus dili — bədii, IT, texniki və tibbi tərcümə', '12 AZN-dən', '13 AZN-dən'],
+    ['Alman, fransız, ingilis, ispan, italyan, ukrayna', '8 AZN-dən', '9 AZN-dən'],
+    ['Bolqar, çex, eston, gürcü, latış, litva, özbək, polyak, qazax, qırğız, tacik, türk, türkmən', '10 AZN-dən', '11 AZN-dən'],
+    ['Bosniya, danimarka, fin, holland, isveç, macar, makedon, norveç, portuqal, rumın, serb, slovak, sloven, xorvat, yunan', '11 AZN-dən', '12 AZN-dən'],
+    ['Alban, çin, ərəb, fars, hind, indoneziya, ivrit, katalan, koreya, ləzgi, malay, monqol, nepal, tay, tatar, vyetnam, yapon', '17 AZN-dən', '19 AZN-dən'],
   ],
 };
 
@@ -94,7 +96,7 @@ return <header id="top" className="header"><div className="container header-in">
 function Hero(){return <section className="hero"><div className="container hero-inner"><div className="hero-copy"><h1><span>{t.heroA}</span><strong>{t.heroB}</strong></h1></div></div><FlagRibbon lang={lang}/></section>}
 function Services(){return <section id="services" className="services-section section-pad"><div className="container">
  <div className="heading-flex"><Title>{t.servicesTitle}</Title></div>
- <div className="services-layout"><div className="services-grid">{t.services.map((service,i)=>{const Icon=serviceIcons[i];return <article key={service} className="service-card"><div className="service-icon"><Icon size={32} strokeWidth={1.8}/></div><h3>{service}</h3><p>{t.serviceDesc[i]}</p></article>})}</div>
+ <div className="services-layout"><div className="services-grid">{t.services.map((service,i)=>{const Icon=serviceIcons[i];return <article key={service} className="service-card"><div className="service-icon"><Icon size={26} strokeWidth={1.6}/></div><h3>{service}</h3><p>{t.serviceDesc[i]}</p></article>})}</div>
  <a className="legal-feature" href="https://yuristvbaku.com/" target="_blank" rel="noopener noreferrer"><span className="overline">{t.legalTag}</span><LegalArt/><h3>{t.legalTitle}</h3><span className="legal-link">{t.legalMore}<ArrowUpRight size={18}/></span></a></div>
  </div></section>}
 function About(){const aboutFactIcons=[Clock3,BriefcaseBusiness,Scale];return <section id="about" className="about-section section-pad"><div className="container about-layout"><div className="portrait-card"><img className="portrait-photo" width={1280} height={1280} src="/assets/zaur-20261211.jpg" alt={t.aboutTitle} loading="lazy" onError={e=>{e.currentTarget.parentElement.classList.add("portrait-no-photo")}}/><div className="portrait-corner"><Scale size={26}/></div></div><div className="about-copy"><div className="about-head"><Title>{t.aboutTitle}</Title><div className="about-rule" aria-hidden="true"/><div className="about-facts">{t.aboutFacts.map((fact,index)=>{const Icon=aboutFactIcons[index]||CheckCircle2;return <span key={fact} className="about-fact"><Icon size={15}/>{fact}</span>})}</div></div><div className="about-body">{t.aboutText.split("\n\n").map((paragraph,index)=><p key={index}>{paragraph}</p>)}</div></div></div></section>}
