@@ -5,7 +5,9 @@
    3. Flags lowered by ~1cm, spaced +1cm apart, rounded corners preserved
    4. Full-width stretched footer, email under phone, uniform gray social icons with tight spacing
    5. Scrollable, responsive legal modals
-   6. Header navigation: wider spacing (+~1cm) and bolder labels
+   6. Header navigation & section headings: unified gradient style, wider spacing, bolder labels
+   7. Sticky portrait photo in About section (desktop)
+   8. Unified flag strip vertical level across RU / EN / AZ
    ============================================================ */
 
 /* 1. Let the animated background ribbon flow all the way through the footer */
@@ -219,16 +221,20 @@
   margin-bottom: 14px !important;
 }
 
-/* 6. Header navigation: wider spacing, bolder labels, iridescent gradient, no fl-ligature, and RU/AZ breathing room */
-.header .nav a {
-  font-weight: 800 !important;
-  font-variant-ligatures: none !important;
-  font-feature-settings: "liga" 0, "clig" 0 !important;
-  background: linear-gradient(90deg, #9a4f24 0%, #6b6330 35%, #1f6b6c 70%, #1b3b72 100%) !important;
+/* 6. Header navigation & section headings: unified gradient style, wider spacing, bolder labels */
+.header .nav a,
+main section > h2,
+main section .section-title {
+  background: linear-gradient(90deg, #1b3b72 0%, #1f6b6c 55%, #9a4f24 100%) !important;
   -webkit-background-clip: text !important;
   background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
   color: transparent !important;
+}
+.header .nav a {
+  font-weight: 800 !important;
+  font-variant-ligatures: none !important;
+  font-feature-settings: "liga" 0, "clig" 0 !important;
   transition: opacity 0.2s ease, filter 0.2s ease !important;
 }
 .header .nav a:hover {
@@ -259,5 +265,15 @@
   .about-layout .portrait-card {
     position: sticky !important;
     top: 110px !important;
+  }
+}
+
+/* 8. Unified flag strip vertical level across RU / EN / AZ */
+@media (min-width: 901px) {
+  .hero h1 {
+    min-height: 3.4em !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
   }
 }
