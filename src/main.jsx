@@ -176,6 +176,11 @@ function Footer(){
  },[opened]);
  const modalTitle=termsOpen?t.termsTitle:accessOpen?t.accessTitle:t.privacyTitle;
  const modalBody=termsOpen?t.termsBody:accessOpen?t.accessBody:t.privacyBody;
+ const socialLinks=contact.social.map(social=>{
+  if(social.label==='Facebook') return {...social, url:'https://www.facebook.com/zaur.bayramov.43035'};
+  if(social.label==='VK' || social.label==='VKontakte') return {...social, url:'https://vk.ru/id2330444'};
+  return social;
+ });
  return <><footer id="footer" className="footer"><span id="contact" className="contact-anchor"/>
   <div className="container footer-layout">
    <div className="footer-logo"><Mark/></div>
@@ -184,7 +189,7 @@ function Footer(){
     <address>{city}<br/><a href={'https://wa.me/'+contact.phone.replace(/\D/g,'')} target="_blank" rel="noopener noreferrer">{contact.phoneLabel}</a></address>
    </div>
    <a className="footer-email" href={'mailto:'+siteEmail}>{siteEmail}</a>
-   <nav className="footer-socials" aria-label={lang==='ru'?'Социальные сети':lang==='az'?'Sosial şəbəkələr':'Social media'}>{contact.social.map(social=><a key={social.label} href={social.url} target="_blank" rel="noopener noreferrer" aria-label={social.label}>{social.label==='LinkedIn'?<LinkedInIcon/>:social.label==='Facebook'?<FacebookIcon/>:<VKIcon/>}</a>)}</nav>
+   <nav className="footer-socials" aria-label={lang==='ru'?'Социальные сети':lang==='az'?'Sosial şəbəkələr':'Social media'}>{socialLinks.map(social=><a key={social.label} href={social.url} target="_blank" rel="noopener noreferrer" aria-label={social.label}>{social.label==='LinkedIn'?<LinkedInIcon/>:social.label==='Facebook'?<FacebookIcon/>:<VKIcon/>}</a>)}</nav>
    <div className="footer-policies"><button onClick={()=>setTermsOpen(true)}>{t.termsTitle}</button><button onClick={()=>setPrivacy(true)}>{lang==='ru'?'Конфиденциальность и cookies':lang==='az'?'Məxfilik və cookies':'Privacy & Cookies'}</button><button onClick={()=>setAccessOpen(true)}>{lang==='ru'?'Доступность':lang==='az'?'Əlçatanlıq':'Accessibility'}</button></div>
    <small className="footer-copyright">© {year} {ownerName}. {t.rights}</small>
   </div>
