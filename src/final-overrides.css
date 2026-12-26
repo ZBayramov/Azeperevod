@@ -7,7 +7,7 @@
    5. Scrollable, responsive legal modals
    6. Unified gradient style for header navigation and all major section headings
    7. Sticky portrait photo in About section (desktop)
-   8. Unified flag strip vertical level + fix clipped AZ cedillas (ş, ç) in hero heading
+   8. Unified flag strip level, equal line spacing across RU/EN/AZ, 2-line EN on desktop, unclipped AZ cedillas
    ============================================================ */
 
 /* 1. Let the animated background ribbon flow all the way through the footer */
@@ -292,20 +292,39 @@ main section .section-title,
   }
 }
 
-/* 8. Unified flag strip vertical level + fix clipped AZ cedillas (ş, ç) in hero heading */
-.hero h1,
-.hero h1 span {
-  line-height: 1.25 !important;
-  padding-bottom: 0.15em !important;
+/* 8. Unified flag strip level, equal line spacing across RU/EN/AZ, 2-line EN on desktop, unclipped AZ cedillas */
+.hero h1 {
+  gap: 0 !important;
+  line-height: 1.24 !important;
   overflow: visible !important;
+}
+.hero h1 > span {
+  display: block !important;
+  line-height: 1.24 !important;
+  margin: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0.14em !important;
+  margin-bottom: -0.14em !important;
+  overflow: visible !important;
+}
+.hero h1 > span:last-child {
+  margin-bottom: 0 !important;
 }
 @media (min-width: 901px) {
   .hero h1 {
-    min-height: 3.4em !important;
+    min-height: 3.8em !important;
     display: flex !important;
     flex-direction: column !important;
     align-items: center !important;
     justify-content: center !important;
     text-align: center !important;
+  }
+  html[lang="en"] .hero h1 {
+    max-width: 1160px !important;
+  }
+}
+@media (min-width: 1100px) {
+  html[lang="en"] .hero h1 > span {
+    white-space: nowrap !important;
   }
 }
