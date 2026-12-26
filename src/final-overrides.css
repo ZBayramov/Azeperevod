@@ -5,7 +5,7 @@
    3. Flags lowered by ~1cm, spaced +1cm apart, rounded corners preserved
    4. Full-width stretched footer, email under phone, uniform gray social icons with tight spacing
    5. Scrollable, responsive legal modals
-   6. Header navigation: Tariflər gradient palette, wider spacing, bolder labels
+   6. Unified gradient style for header navigation and all major section headings
    7. Sticky portrait photo in About section (desktop)
    8. Unified flag strip vertical level + fix clipped AZ cedillas (ş, ç) in hero heading
    ============================================================ */
@@ -221,19 +221,44 @@
   margin-bottom: 14px !important;
 }
 
-/* 6. Header navigation: Tariflər gradient palette, wider spacing, bolder labels */
-.header .nav a {
-  font-weight: 800 !important;
-  padding-bottom: 0.18em !important;
-  line-height: 1.35 !important;
-  overflow: visible !important;
-  font-variant-ligatures: none !important;
-  font-feature-settings: "liga" 0, "clig" 0 !important;
+/* 6. Unified gradient style for header navigation and all major section headings */
+.header .nav a,
+main section h2,
+main section .section-title,
+.about-layout h2,
+.about-layout h3,
+.payment-section h2,
+.payment-section h3,
+.payment-section .payment-title,
+.payment-section .payment-heading {
   background: linear-gradient(90deg, #6b5832 0%, #2f5e52 50%, #5c4663 100%) !important;
   -webkit-background-clip: text !important;
   background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
   color: transparent !important;
+  padding-bottom: 0.14em !important;
+  overflow: visible !important;
+}
+.about-layout h2,
+.about-layout h3 {
+  width: fit-content !important;
+  max-width: 100% !important;
+}
+.payment-section h2,
+.payment-section h3,
+.payment-section .payment-title,
+.payment-section .payment-heading {
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.header .nav a {
+  font-weight: 800 !important;
+  padding-bottom: 0.18em !important;
+  line-height: 1.35 !important;
+  font-variant-ligatures: none !important;
+  font-feature-settings: "liga" 0, "clig" 0 !important;
   transition: opacity 0.2s ease, filter 0.2s ease !important;
 }
 .header .nav a:hover {
