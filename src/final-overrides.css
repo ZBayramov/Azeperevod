@@ -5,9 +5,9 @@
    3. Flags lowered by ~1cm, spaced +1cm apart, rounded corners preserved
    4. Full-width stretched footer, email under phone, uniform gray social icons with tight spacing
    5. Scrollable, responsive legal modals
-   6. Header navigation: wider spacing, bolder labels, gradient style
+   6. Header navigation: Tariflər gradient palette, wider spacing, bolder labels
    7. Sticky portrait photo in About section (desktop)
-   8. Unified flag strip vertical level across RU / EN / AZ
+   8. Unified flag strip vertical level + fix clipped AZ cedillas (ş, ç) in hero heading
    ============================================================ */
 
 /* 1. Let the animated background ribbon flow all the way through the footer */
@@ -221,14 +221,15 @@
   margin-bottom: 14px !important;
 }
 
-/* 6. Header navigation: wider spacing, bolder labels, gradient without clipping descenders */
+/* 6. Header navigation: Tariflər gradient palette, wider spacing, bolder labels */
 .header .nav a {
   font-weight: 800 !important;
-  padding-bottom: 0.14em !important;
-  line-height: 1.3 !important;
+  padding-bottom: 0.18em !important;
+  line-height: 1.35 !important;
+  overflow: visible !important;
   font-variant-ligatures: none !important;
   font-feature-settings: "liga" 0, "clig" 0 !important;
-  background: linear-gradient(90deg, #9a4f24 0%, #6b6330 35%, #1f6b6c 70%, #1b3b72 100%) !important;
+  background: linear-gradient(90deg, #6b5832 0%, #2f5e52 50%, #5c4663 100%) !important;
   -webkit-background-clip: text !important;
   background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -236,8 +237,8 @@
   transition: opacity 0.2s ease, filter 0.2s ease !important;
 }
 .header .nav a:hover {
-  opacity: 0.8 !important;
-  filter: brightness(1.15) !important;
+  opacity: 0.78 !important;
+  filter: brightness(1.12) !important;
 }
 @media (min-width: 901px) {
   .header .nav {
@@ -266,7 +267,13 @@
   }
 }
 
-/* 8. Unified flag strip vertical level across RU / EN / AZ */
+/* 8. Unified flag strip vertical level + fix clipped AZ cedillas (ş, ç) in hero heading */
+.hero h1,
+.hero h1 span {
+  line-height: 1.25 !important;
+  padding-bottom: 0.15em !important;
+  overflow: visible !important;
+}
 @media (min-width: 901px) {
   .hero h1 {
     min-height: 3.4em !important;
