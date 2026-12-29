@@ -1,148 +1,330 @@
-/* ==========================================================================
-   AZEPEREVOD — FINAL OVERRIDES (RU & AZ NAV SHIFT + FULL LAYOUT POLISH)
-   ========================================================================== */
+/* ============================================================
+   FINAL PRODUCTION OVERRIDES (Dec 2026)
+   1. Full-height animated ribbon through footer
+   2. Logo +0.5cm top breathing room, natural colors + gentle brightness, no blue border on lang switch
+   3. Flags lowered by ~1cm, spaced +1cm apart, rounded corners preserved
+   4. Full-width stretched footer, email under phone, uniform gray social icons with tight spacing
+   5. Scrollable, responsive legal modals
+   6. Unified gradient style for header navigation and all major section headings
+   7. Sticky portrait photo in About section (desktop)
+   8. Unified flag strip level, equal line spacing across RU/EN/AZ, 2-line EN on desktop, unclipped AZ cedillas
+   ============================================================ */
 
-:root {
-  --azp-nav-shift: 38px;
-  --azp-accent: #1d4ed8;
-  --azp-border: rgba(15, 23, 42, 0.12);
-  --azp-text: #0f172a;
-  --azp-muted: #475569;
+/* 1. Let the animated background ribbon flow all the way through the footer */
+.footer {
+  background: transparent !important;
+}
+.payment-section {
+  background: rgba(255, 250, 242, 0.52) !important;
 }
 
-/* 1. Анимированная лента фона на всю высоту до копирайта */
-.ribbon-bg,
-.animated-ribbon,
-[class*="ribbon"] {
-  min-height: 100%;
-  height: auto;
-  bottom: 0;
+/* 2. Header logo lowered by ~0.5cm (18px), natural colors with gentle brightness */
+.header .brand {
+  padding-top: 18px;
+}
+.brand-wordmark {
+  opacity: 1 !important;
+  filter: none !important;
+}
+@media (max-width: 550px) {
+  .header .brand {
+    padding-top: 10px;
+  }
+}
+/* Premium glassmorphic segmented language switcher (no flags) */
+.header .lang-switch {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 2px !important;
+  padding: 4px !important;
+  border-radius: 999px !important;
+  background: rgba(255, 255, 255, 0.58) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(27, 54, 93, 0.14) !important;
+  box-shadow: 0 4px 16px rgba(27, 54, 93, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
+}
+.header .lang-switch img {
+  display: none !important;
+}
+.header .lang-switch a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 38px !important;
+  height: 30px !important;
+  padding: 0 10px !important;
+  border-radius: 999px !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #4a5568 !important;
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-decoration: none !important;
+  transition: all 0.25s ease !important;
+}
+.header .lang-switch a:hover:not(.selected) {
+  color: #1b365d !important;
+  background: rgba(27, 54, 93, 0.07) !important;
+}
+.header .lang-switch a.selected {
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+  background: linear-gradient(135deg, #1b3b72 0%, #1f6b6c 65%, #9a4f24 100%) !important;
+  box-shadow: 0 2px 10px rgba(27, 59, 114, 0.28) !important;
 }
 
-/* 2. Логотип: опускаем примерно на 0.5 см */
-.header-logo,
-.site-logo,
-.logo,
-[class*="logo"] img {
-  position: relative;
-  transform: translateY(19px);
+/* 3. Flags: lowered by ~1cm, spaced +1cm apart, rounded corners preserved */
+.hero > .flag-section {
+  margin-top: 38px !important;
 }
-
-/* 3. Навигация (Главная, Услуги, Обо мне, Тарифы и т.д.):
-   сдвиг ~1 см вправо ТОЛЬКО для RU и AZ, английскую версию не трогаем */
-html[lang="ru"] nav,
-html[lang="ru"] .nav,
-html[lang="ru"] .nav-links,
-html[lang="ru"] .nav-menu,
-html[lang="ru"] .header-nav,
-html[lang="az"] nav,
-html[lang="az"] .nav,
-html[lang="az"] .nav-links,
-html[lang="az"] .nav-menu,
-html[lang="az"] .header-nav {
-  transform: translateX(var(--azp-nav-shift));
+.hero .flag-item {
+  width: 134px !important;
+  flex-basis: 134px !important;
+  padding: 10px 18px !important;
+  gap: 8px !important;
 }
-
-/* На узких экранах убираем горизонтальный сдвиг, чтобы не резало край */
-@media (max-width: 900px) {
-  html[lang="ru"] nav,
-  html[lang="ru"] .nav,
-  html[lang="ru"] .nav-links,
-  html[lang="ru"] .nav-menu,
-  html[lang="ru"] .header-nav,
-  html[lang="az"] nav,
-  html[lang="az"] .nav,
-  html[lang="az"] .nav-links,
-  html[lang="az"] .nav-menu,
-  html[lang="az"] .header-nav {
-    transform: none;
+.hero .flag-item img {
+  width: 68px !important;
+  height: 50px !important;
+  object-fit: contain !important;
+  border-radius: 10px !important;
+}
+@media (max-width: 550px) {
+  .hero > .flag-section {
+    margin-top: 28px !important;
+  }
+  .hero .flag-item {
+    width: 104px !important;
+    flex-basis: 104px !important;
+    padding: 8px 10px !important;
+  }
+  .hero .flag-item img {
+    width: 58px !important;
+    height: 43px !important;
+    border-radius: 8px !important;
   }
 }
 
-/* 4. Переключатель языков: убираем синюю рамку у активного,
-   сдвигаем флаги ближе (~1 см) и увеличиваем на ~20% */
-.lang-switcher,
-.language-switcher,
-[class*="lang-switch"] {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
+/* 4. Footer stretched across full width, email under phone, uniform gray social icons */
+.footer-socials {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+.footer-socials a {
+  color: #6e747c !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 26px !important;
+  height: 26px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.footer-socials a:hover {
+  color: #1b365d !important;
+}
+.footer-socials svg {
+  width: 26px !important;
+  height: 26px !important;
+  display: block !important;
 }
 
-.lang-switcher .active,
-.lang-switcher [aria-current="true"],
-.language-switcher .active,
-.language-switcher [aria-current="true"] {
-  border: none !important;
-  outline: none !important;
-  box-shadow: none !important;
+@media (min-width: 1024px) {
+  .footer-layout {
+    width: calc(100% - 48px) !important;
+    max-width: 1600px !important;
+    grid-template-rows: auto auto !important;
+  }
+  .footer-logo {
+    grid-column: 1 / 3 !important;
+    grid-row: 1 / 3 !important;
+    align-self: start !important;
+    padding-left: 0 !important;
+    margin-bottom: 0 !important;
+  }
+  .footer-address {
+    grid-column: 3 / 7 !important;
+    grid-row: 1 !important;
+    padding-bottom: 0 !important;
+  }
+  .footer-layout > .footer-email {
+    grid-column: 3 / 7 !important;
+    grid-row: 2 !important;
+    align-self: start !important;
+    margin-top: 10px !important;
+    padding-bottom: 10px !important;
+    font-weight: 800 !important;
+  }
+  .footer-layout .footer-socials {
+    grid-column: 7 / 13 !important;
+    grid-row: 1 !important;
+    justify-content: flex-end !important;
+    padding-right: 0 !important;
+  }
+  .footer-layout .footer-policies {
+    grid-column: 4 / 10 !important;
+    grid-row: 2 !important;
+    align-self: end !important;
+    flex-wrap: nowrap !important;
+    white-space: nowrap !important;
+    justify-content: center !important;
+    gap: 24px !important;
+  }
+  .footer-layout .footer-copyright {
+    grid-column: 10 / 13 !important;
+    grid-row: 2 !important;
+    align-self: end !important;
+    padding-right: 0 !important;
+    white-space: nowrap !important;
+    text-align: right !important;
+  }
 }
 
-.lang-switcher img,
-.language-switcher img,
-[class*="lang"] img,
-.flag-icon {
-  transform: scale(1.2);
-  margin-left: -6px;
-  margin-right: -6px;
+/* 5. Legal modals: proper height and smooth scrolling on desktop & mobile */
+.modal-back {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 1000 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 20px !important;
+}
+.modal {
+  position: relative !important;
+  width: min(740px, 100%) !important;
+  max-height: min(85vh, 85dvh) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+}
+.modal h2 {
+  flex: 0 0 auto;
+  padding-right: 36px;
+}
+.modal .policy-copy {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  padding-right: 10px !important;
+  line-height: 1.65 !important;
+}
+.modal .policy-copy p {
+  margin-bottom: 14px !important;
 }
 
-/* 5. Футер: растягиваем по ширине контейнера, контакты слева,
-   правовые ссылки в одну строку, копирайт справа */
-footer,
-.site-footer,
-.footer {
-  width: 100%;
+/* 6. Unified gradient style for header navigation and all major section headings */
+.header .nav a,
+main section h2,
+main section .section-title,
+.about-layout h2,
+.about-layout h3,
+.payment-section h2,
+.payment-section h3,
+.payment-section .payment-title,
+.payment-section .payment-heading {
+  background: linear-gradient(90deg, #6b5832 0%, #2f5e52 50%, #5c4663 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+  padding-bottom: 0.14em !important;
+  overflow: visible !important;
+}
+.about-layout h2,
+.about-layout h3 {
+  width: fit-content !important;
+  max-width: 100% !important;
+}
+.payment-section h2,
+.payment-section h3,
+.payment-section .payment-title,
+.payment-section .payment-heading {
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.header .nav a {
+  font-weight: 800 !important;
+  padding-bottom: 0.18em !important;
+  line-height: 1.35 !important;
+  font-variant-ligatures: none !important;
+  font-feature-settings: "liga" 0, "clig" 0 !important;
+  transition: opacity 0.2s ease, filter 0.2s ease !important;
+}
+.header .nav a:hover {
+  opacity: 0.78 !important;
+  filter: brightness(1.12) !important;
+}
+@media (min-width: 901px) {
+  .header .nav {
+    gap: 38px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 36px !important;
+    padding-right: 24px !important;
+  }
+  html[lang="ru"] .header .nav {
+    gap: 32px !important;
+  }
+  html[lang="az"] .header .nav {
+    gap: 28px !important;
+  }
 }
 
-.footer-inner,
-.footer-container,
-footer > div {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  width: 100%;
+/* 7. Sticky portrait photo in About section (desktop) */
+@media (min-width: 901px) {
+  .about-layout {
+    align-items: start !important;
+  }
+  .about-layout .portrait-card {
+    position: sticky !important;
+    top: 110px !important;
+  }
 }
 
-.footer-brand,
-.footer-contacts {
-  text-align: left;
+/* 8. Unified flag strip level, equal line spacing across RU/EN/AZ, 2-line EN on desktop, unclipped AZ cedillas */
+.hero h1 {
+  gap: 0 !important;
+  line-height: 1.24 !important;
+  overflow: visible !important;
 }
-
-.footer-contacts a[href^="mailto:"],
-a[href^="mailto:info@azeperevod.com"],
-a[href^="mailto:office@azeperevod.com"] {
-  font-weight: 700;
+.hero h1 > span {
+  display: block !important;
+  line-height: 1.24 !important;
+  margin: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0.14em !important;
+  margin-bottom: -0.14em !important;
+  overflow: visible !important;
 }
-
-.footer-legal,
-.legal-links {
-  display: flex;
-  flex-wrap: nowrap;
-  gap: 16px;
-  white-space: nowrap;
+.hero h1 > span:last-child {
+  margin-bottom: 0 !important;
 }
-
-.footer-copyright,
-.copyright {
-  margin-left: auto;
-  text-align: right;
+@media (min-width: 901px) {
+  .hero h1 {
+    min-height: 3.8em !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+  html[lang="en"] .hero h1 {
+    max-width: 1160px !important;
+  }
 }
-
-/* 6. Модальные окна: нормальный скролл внутри */
-.modal,
-.modal-backdrop,
-[role="dialog"] {
-  overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
-  max-height: 100vh;
-}
-
-.modal-content,
-.modal-body,
-[role="dialog"] > div {
-  max-height: 85vh;
-  overflow-y: auto;
+@media (min-width: 1100px) {
+  html[lang="en"] .hero h1 > span {
+    white-space: nowrap !important;
+  }
 }
